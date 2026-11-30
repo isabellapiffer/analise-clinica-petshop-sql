@@ -1,0 +1,8 @@
+id_servico_clinica,servico,preco
+1,Consulta,180
+2,Retorno,80
+3,Vacinação,40
+4,Aplicação de medicamento,40
+5,Exame de sangue,120
+6,Exame de pele (citologia),90
+7,Cirurgia de castração,950

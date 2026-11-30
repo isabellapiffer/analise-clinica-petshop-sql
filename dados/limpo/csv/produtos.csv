@@ -1,0 +1,51 @@
+id_produto,nome,categoria,area,especie,laboratorio,preco,local_venda,precisa_receita
+1,Drontal Plus,Vermífugo,Parasitas,Cão,Elanco,45,Loja,Não
+2,Drontal Gatos,Vermífugo,Parasitas,Gato,Elanco,38,Loja,Não
+3,Milbemax C,Vermífugo,Parasitas,Cão,Elanco,60,Loja,Não
+4,Milbemax G,Vermífugo,Parasitas,Gato,Elanco,55,Loja,Não
+5,Endogard,Vermífugo,Parasitas,Cão,Virbac,42,Loja,Não
+6,Vermivet Plus,Vermífugo,Parasitas,Cão,Biovet,25,Loja,Não
+7,NexGard,Antiparasitário,Parasitas,Cão,Boehringer Ingelheim,95,Loja,Não
+8,NexGard Spectra,Antiparasitário,Parasitas,Cão,Boehringer Ingelheim,130,Loja,Não
+9,Simparic,Antiparasitário,Parasitas,Cão,Zoetis,105,Loja,Não
+10,Credeli,Antiparasitário,Parasitas,Cão,Elanco,90,Loja,Não
+11,Bravecto Cães,Antiparasitário,Parasitas,Cão,MSD Saúde Animal,230,Loja,Não
+12,Bravecto Transdermal Gatos,Antiparasitário,Parasitas,Gato,MSD Saúde Animal,220,Loja,Não
+13,Revolution Gatos,Antiparasitário,Parasitas,Gato,Zoetis,85,Loja,Não
+14,Frontline Plus,Antiparasitário,Parasitas,Ambos,Boehringer Ingelheim,75,Loja,Não
+15,Coleira Seresto,Antiparasitário,Parasitas,Ambos,Elanco,280,Loja,Não
+16,Agemoxi CL 250 mg,Antibiótico,Infecção,Ambos,Agener União,95,Loja,Sim
+17,Synulox 250 mg,Antibiótico,Infecção,Ambos,Zoetis,150,Loja,Sim
+18,Flotril 50 mg,Antibiótico,Infecção,Ambos,MSD Saúde Animal,60,Loja,Sim
+19,Rilexine (cefalexina),Antibiótico,Infecção,Ambos,Virbac,85,Loja,Sim
+20,Convenia (injetável),Antibiótico,Infecção,Ambos,Zoetis,220,Clínica,Sim
+21,Organew,Probiótico,Gastrointestinal,Ambos,Vetnil,42,Loja,Não
+22,Organnact Probiot Pet,Probiótico,Gastrointestinal,Ambos,Organnact,35,Loja,Não
+23,Bio Canis,Probiótico,Gastrointestinal,Cão,Ourofino,40,Loja,Não
+24,Pbiotics,Probiótico,Gastrointestinal,Ambos,Mundo Animal,30,Loja,Não
+25,Maxicam,Anti-inflamatório,Dor e inflamação,Ambos,Ourofino,45,Loja,Sim
+26,Previcox,Anti-inflamatório,Articular,Cão,Boehringer Ingelheim,140,Loja,Sim
+27,Carproflan,Anti-inflamatório,Articular,Cão,Agener União,85,Loja,Sim
+28,Onsior,Anti-inflamatório,Dor e inflamação,Ambos,Elanco,120,Loja,Sim
+29,Apoquel,Antialérgico,Dermatologia,Cão,Zoetis,290,Loja,Sim
+30,Zenrelia,Antialérgico,Dermatologia,Cão,Elanco,260,Loja,Sim
+31,Numelvi,Antialérgico,Dermatologia,Cão,MSD Saúde Animal,280,Loja,Sim
+32,Cytopoint (injetável),Anticorpo monoclonal,Dermatologia,Cão,Zoetis,350,Clínica,Sim
+33,Librela (injetável),Anticorpo monoclonal,Articular,Cão,Zoetis,420,Clínica,Sim
+34,Solensia (injetável),Anticorpo monoclonal,Articular,Gato,Zoetis,380,Clínica,Sim
+35,Condroton 500,Suplemento,Articular,Cão,Vetnil,70,Loja,Não
+36,Shampoo Cloresten,Shampoo,Dermatologia,Ambos,Agener União,75,Loja,Não
+37,Shampoo Hexadene,Shampoo,Dermatologia,Ambos,Virbac,85,Loja,Não
+38,Shampoo Allermyl,Shampoo,Dermatologia,Ambos,Virbac,90,Loja,Não
+39,Shampoo Douxo S3 Calm,Shampoo,Dermatologia,Ambos,Ceva,120,Loja,Não
+40,Ração Premier Cães Adultos 15 kg,Ração,Nutrição,Cão,PremieRpet,280,Loja,Não
+41,Ração Golden Cães Adultos 15 kg,Ração,Nutrição,Cão,PremieRpet,190,Loja,Não
+42,Ração Royal Canin Medium Adult 15 kg,Ração,Nutrição,Cão,Royal Canin,420,Loja,Não
+43,Ração Royal Canin Hypoallergenic 10 kg,Ração,Dermatologia,Cão,Royal Canin,520,Loja,Sim
+44,Ração Golden Gatos Castrados 10 kg,Ração,Nutrição,Gato,PremieRpet,180,Loja,Não
+45,"Ração Royal Canin Indoor 7,5 kg",Ração,Nutrição,Gato,Royal Canin,380,Loja,Não
+46,Vacina V10 Vanguard Plus,Vacina,Prevenção,Cão,Zoetis,110,Clínica,Sim
+47,Vacina antirrábica Nobivac Raiva,Vacina,Prevenção,Ambos,MSD Saúde Animal,80,Clínica,Sim
+48,Vacina gripe canina Nobivac KC,Vacina,Prevenção,Cão,MSD Saúde Animal,120,Clínica,Sim
+49,Vacina leishmaniose Leish-Tec,Vacina,Prevenção,Cão,Ceva,200,Clínica,Sim
+50,Vacina felina Felocell CVR,Vacina,Prevenção,Gato,Zoetis,120,Clínica,Sim

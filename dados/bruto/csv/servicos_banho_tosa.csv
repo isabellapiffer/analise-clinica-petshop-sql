@@ -1,0 +1,17 @@
+id_servico,servico,porte,preco
+1,Banho,P,60
+2,Banho,M,75
+3,Banho,G,95
+4,Banho,GG,120
+5,Banho + tosa higiênica,P,75
+6,Banho + tosa higiênica,M,90
+7,Banho + tosa higiênica,G,110
+8,Banho + tosa higiênica,GG,135
+9,Banho + tosa completa,P,100
+10,Banho + tosa completa,M,120
+11,Banho + tosa completa,G,150
+12,Banho + tosa completa,GG,190
+13,Banho + hidratação,P,90
+14,Banho + hidratação,M,105
+15,Banho + hidratação,G,125
+16,Banho + hidratação,GG,150

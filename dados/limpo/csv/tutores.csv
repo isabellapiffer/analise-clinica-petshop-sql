@@ -1,0 +1,431 @@
+id_tutor,nome,bairro,data_cadastro
+1,Henrique Silva,Parque Industrial,2021-05-16
+2,Vinícius Moreira,Jardim América,2021-02-11
+3,Jorge Costa,Jardim das Flores,2024-12-10
+4,Gustavo Oliveira,Santa Cruz,2023-07-11
+5,Gustavo Almeida,Vila Nova,2022-01-17
+6,Camila Ferreira,Parque Industrial,2020-04-24
+7,Rodrigo Almeida,Jardim América,2022-05-27
+8,Larissa Freitas,Jardim América,2020-05-10
+9,Rodrigo Vieira,Santa Cruz,2023-08-05
+10,William Nunes,Vila Nova,2021-02-11
+11,William Ferreira,Jardim das Flores,2023-03-07
+12,Larissa Almeida,Jardim América,2023-05-27
+13,Thiago Freitas,Vila Nova,2023-01-09
+14,Mariana Gomes,Centro,2022-08-14
+15,Natália Cardoso,Vila Nova,2022-05-14
+16,Ana Oliveira,Vila Nova,2024-08-30
+17,Renato Ribeiro,Vila Rica,2023-02-12
+18,Beatriz Pereira,Jardim das Flores,2022-11-06
+19,Otávio Freitas,Bela Vista,2021-05-03
+20,Lucas Souza,Bela Vista,2021-03-12
+21,Letícia Nunes,Bela Vista,2023-09-29
+22,Sabrina Santos,Bela Vista,2022-05-17
+23,Henrique Oliveira,Centro,2024-06-01
+24,Jorge Ferreira,Jardim América,2024-06-30
+25,Gabriela Martins,Parque Industrial,2025-04-26
+26,Eduarda Vieira,Jardim América,2023-08-06
+27,Gabriela Moreira,Jardim América,2021-10-04
+28,Rodrigo Freitas,Parque Industrial,2023-10-05
+29,William Araújo,Santa Cruz,2022-04-16
+30,William Martins,Bela Vista,2020-01-01
+31,Felipe Ribeiro,Santa Cruz,2023-07-20
+32,Letícia Vieira,Parque Industrial,2022-04-28
+33,Paula Pereira,Vila Rica,2025-06-14
+34,Matheus Carvalho,Jardim América,2025-03-29
+35,Rafael Almeida,Jardim das Flores,2023-01-11
+36,Leandro Santos,Jardim América,2022-05-10
+37,Tatiane Ferreira,Centro,2022-09-21
+38,Rodrigo Silva,Centro,2025-08-29
+39,Caio Vieira,Jardim América,2024-10-11
+40,Carla Vieira,Parque Industrial,2021-05-21
+41,William Teixeira,Jardim América,2022-02-07
+42,Ana Rocha,Jardim América,2024-04-18
+43,Gustavo Carvalho,Vila Nova,2021-10-27
+44,Beatriz Costa,Vila Rica,2022-04-12
+45,Rafael Ribeiro,Vila Rica,2022-01-25
+46,Henrique Campos,Vila Nova,2020-09-01
+47,Fernanda Pereira,Vila Nova,2023-12-21
+48,Lucas Ribeiro,Santa Cruz,2022-06-21
+49,Jorge Lima,Jardim das Flores,2024-11-07
+50,Camila Oliveira,Vila Rica,2022-04-16
+51,Sabrina Nunes,Jardim América,2021-02-09
+52,Matheus Campos,Vila Rica,2024-10-22
+53,Mariana Campos,Centro,2021-05-27
+54,Marcos Mendes,Bela Vista,2022-06-24
+55,Gabriela Pereira,Vila Rica,2023-11-21
+56,Juliana Araújo,Vila Rica,2024-01-02
+57,Isadora Ribeiro,Vila Rica,2023-12-01
+58,Felipe Ferreira,Vila Rica,2024-04-26
+59,Thiago Vieira,Santa Cruz,2025-02-28
+60,Aline Costa,Jardim América,2024-09-01
+61,Jorge Mendes,Santa Cruz,2024-05-09
+62,Felipe Carvalho,Jardim América,2025-06-30
+63,Daniel Ribeiro,Vila Nova,2022-06-01
+64,Rafael Mendes,Parque Industrial,2024-05-26
+65,Larissa Oliveira,Bela Vista,2021-12-08
+66,Lucas Gomes,Bela Vista,2023-12-03
+67,Tatiane Ribeiro,Santa Cruz,2024-08-23
+68,Carla Ribeiro,Santa Cruz,2024-02-04
+69,Fernanda Araújo,Vila Nova,2021-07-12
+70,Eduarda Lima,Jardim América,2024-08-19
+71,Renato Machado,Jardim das Flores,2022-04-16
+72,Renato Gomes,Jardim América,2023-11-27
+73,Thiago Santos,Vila Rica,2021-03-20
+74,Natália Souza,Jardim das Flores,2025-04-10
+75,Otávio Oliveira,Parque Industrial,2025-07-21
+76,Marcos Souza,Vila Nova,2020-02-22
+77,Beatriz Souza,Vila Rica,2022-09-02
+78,Patrícia Oliveira,Vila Nova,2024-11-25
+79,Renato Araújo,Jardim das Flores,2020-07-22
+80,Jorge Freitas,Jardim das Flores,2024-03-09
+81,Matheus Ribeiro,Parque Industrial,2023-03-29
+82,Mariana Cardoso,Centro,2025-09-28
+83,Débora Silva,Jardim América,2020-10-20
+84,Larissa Gomes,Jardim das Flores,2021-10-26
+85,Priscila Mendes,Centro,2021-09-23
+86,Vanessa Carvalho,Jardim América,2022-10-15
+87,Mariana Silva,Santa Cruz,2020-06-08
+88,Letícia Barbosa,Jardim das Flores,2025-01-05
+89,Paula Carvalho,Jardim das Flores,2024-03-19
+90,Jorge Almeida,Vila Nova,2023-05-18
+91,Eduarda Mendes,Bela Vista,2021-09-12
+92,Letícia Moreira,Centro,2022-08-05
+93,Caio Machado,Vila Nova,2023-08-16
+94,Caio Freitas,Santa Cruz,2023-07-16
+95,Caio Oliveira,Santa Cruz,2020-10-16
+96,Caio Lima,Jardim das Flores,2023-11-04
+97,Tatiane Costa,Vila Nova,2020-10-08
+98,Letícia Lima,Vila Nova,2020-11-11
+99,Rafael Barbosa,Parque Industrial,2022-07-08
+100,Renato Vieira,Jardim América,2022-02-21
+101,Bruno Rocha,Santa Cruz,2022-10-25
+102,Isadora Santos,Vila Nova,2022-08-25
+103,Eduarda Souza,Centro,2025-05-26
+104,Marcos Freitas,Santa Cruz,2022-12-08
+105,Fernanda Almeida,Jardim das Flores,2022-01-01
+106,Caio Nunes,Vila Rica,2023-11-03
+107,Caio Almeida,Jardim América,2022-01-23
+108,Marcos Cardoso,Jardim das Flores,2020-07-29
+109,Débora Moreira,Centro,2024-10-08
+110,Patrícia Santos,Santa Cruz,2021-04-28
+111,Eduarda Teixeira,Jardim América,2022-01-21
+112,Henrique Almeida,Parque Industrial,2025-04-01
+113,Vinícius Ferreira,Vila Nova,2021-02-15
+114,Felipe Oliveira,Jardim América,2022-09-07
+115,Daniel Souza,Vila Nova,2021-09-14
+116,Camila Almeida,Jardim das Flores,2021-09-12
+117,Lucas Santos,Jardim das Flores,2024-01-30
+118,Tatiane Nunes,Bela Vista,2023-08-07
+119,Simone Barbosa,Vila Nova,2023-05-27
+120,Gabriela Carvalho,Bela Vista,2020-09-07
+121,Lucas Campos,Vila Rica,2020-11-22
+122,Juliana Santos,Santa Cruz,2021-02-02
+123,Juliana Gomes,Santa Cruz,2024-12-13
+124,Letícia Campos,Santa Cruz,2025-08-30
+125,Leandro Teixeira,Centro,2023-11-10
+126,Larissa Araújo,Jardim América,2023-06-23
+127,Otávio Rocha,Vila Rica,2023-06-06
+128,Natália Ferreira,Parque Industrial,2021-09-03
+129,Jorge Ribeiro,Santa Cruz,2020-06-10
+130,Paula Santos,Vila Rica,2021-11-07
+131,Natália Vieira,Bela Vista,2024-11-24
+132,Marcos Rocha,Centro,2024-06-29
+133,Sabrina Machado,Bela Vista,2021-11-21
+134,Isadora Mendes,Centro,2021-05-23
+135,Fernanda Machado,Jardim das Flores,2023-09-29
+136,Paula Ferreira,Vila Nova,2025-05-04
+137,Matheus Oliveira,Santa Cruz,2022-12-17
+138,Aline Araújo,Parque Industrial,2023-10-25
+139,Camila Barbosa,Centro,2021-09-23
+140,Daniel Oliveira,Centro,2025-04-28
+141,Gustavo Barbosa,Jardim América,2025-01-21
+142,Isadora Campos,Centro,2024-01-04
+143,Daniel Ferreira,Vila Rica,2022-04-03
+144,Lucas Carvalho,Santa Cruz,2023-10-09
+145,Marcos Nunes,Vila Rica,2023-02-12
+146,Marcos Vieira,Parque Industrial,2021-05-08
+147,Gustavo Ferreira,Jardim das Flores,2021-11-07
+148,Ana Costa,Vila Rica,2024-04-30
+149,Simone Vieira,Santa Cruz,2024-07-27
+150,Leandro Ribeiro,Parque Industrial,2021-11-06
+151,Débora Pereira,Vila Rica,2023-01-24
+152,Daniel Vieira,Parque Industrial,2020-10-08
+153,Tatiane Silva,Jardim América,2023-02-03
+154,Gabriela Araújo,Bela Vista,2021-01-28
+155,Gustavo Cardoso,Centro,2023-07-28
+156,Carla Ferreira,Vila Rica,2023-11-18
+157,Aline Silva,Vila Nova,2025-08-24
+158,Débora Santos,Jardim das Flores,2021-04-20
+159,Patrícia Mendes,Jardim América,2023-02-06
+160,Felipe Almeida,Vila Nova,2023-12-28
+161,Patrícia Cardoso,Jardim das Flores,2022-04-15
+162,Felipe Campos,Vila Nova,2024-09-05
+163,William Mendes,Bela Vista,2025-01-04
+164,Matheus Lima,Parque Industrial,2023-05-20
+165,Rafael Carvalho,Santa Cruz,2022-03-15
+166,Otávio Barbosa,Jardim América,2024-03-11
+167,Priscila Martins,Jardim América,2023-11-17
+168,Letícia Santos,Jardim América,2023-08-14
+169,Jorge Gomes,Parque Industrial,2022-07-21
+170,Gabriela Freitas,Vila Nova,2024-09-06
+171,Mariana Martins,Parque Industrial,2023-06-11
+172,Rodrigo Pereira,Vila Rica,2021-02-07
+173,Renato Moreira,Bela Vista,2023-10-11
+174,Rodrigo Machado,Vila Nova,2024-06-26
+175,Natália Martins,Vila Rica,2025-06-01
+176,Paula Ribeiro,Bela Vista,2021-04-05
+177,Rodrigo Gomes,Vila Rica,2020-03-26
+178,Felipe Barbosa,Parque Industrial,2024-04-30
+179,Otávio Costa,Santa Cruz,2025-08-06
+180,Gabriela Lima,Centro,2025-02-25
+181,Tatiane Carvalho,Vila Rica,2020-07-09
+182,Aline Ribeiro,Vila Nova,2023-03-29
+183,Larissa Barbosa,Parque Industrial,2022-05-26
+184,Patrícia Silva,Jardim das Flores,2021-12-04
+185,Letícia Freitas,Jardim das Flores,2021-03-20
+186,Bruno Freitas,Parque Industrial,2024-07-29
+187,Eduarda Araújo,Santa Cruz,2024-01-13
+188,Vanessa Nunes,Jardim América,2022-04-30
+189,Otávio Lima,Jardim das Flores,2022-03-11
+190,Matheus Santos,Vila Nova,2023-09-09
+191,Sabrina Pereira,Jardim das Flores,2021-07-04
+192,Gabriela Teixeira,Parque Industrial,2020-08-24
+193,Marcos Santos,Jardim América,2023-09-04
+194,Daniel Pereira,Centro,2022-11-22
+195,Leandro Silva,Centro,2021-12-10
+196,Juliana Oliveira,Jardim América,2020-05-07
+197,Thiago Ferreira,Vila Nova,2021-02-19
+198,William Machado,Parque Industrial,2020-03-23
+199,Rafael Souza,Jardim das Flores,2020-10-13
+200,Sabrina Oliveira,Parque Industrial,2020-05-12
+201,Otávio Pereira,Vila Nova,2022-07-02
+202,Gustavo Lima,Parque Industrial,2023-08-09
+203,Débora Teixeira,Bela Vista,2022-03-06
+204,Priscila Ferreira,Parque Industrial,2024-04-12
+205,Gustavo Gomes,Vila Nova,2024-06-26
+206,Lucas Lima,Vila Rica,2021-01-20
+207,Caio Moreira,Santa Cruz,2020-09-24
+208,Beatriz Gomes,Jardim América,2025-01-17
+209,Marcos Machado,Santa Cruz,2025-09-20
+210,Lucas Martins,Centro,2025-08-04
+211,Eduarda Ferreira,Vila Nova,2021-10-16
+212,Rafael Machado,Jardim das Flores,2021-06-09
+213,Débora Cardoso,Parque Industrial,2022-09-08
+214,Gustavo Pereira,Jardim das Flores,2023-01-25
+215,Mariana Pereira,Parque Industrial,2021-11-09
+216,Simone Souza,Vila Rica,2022-03-25
+217,Sabrina Barbosa,Bela Vista,2021-04-08
+218,Camila Santos,Jardim América,2025-06-19
+219,Mariana Costa,Vila Nova,2025-10-04
+220,Henrique Rocha,Jardim das Flores,2023-03-06
+221,Juliana Carvalho,Vila Rica,2020-04-10
+222,Felipe Costa,Vila Rica,2022-04-13
+223,Rafael Santos,Parque Industrial,2022-01-08
+224,Matheus Barbosa,Santa Cruz,2022-08-29
+225,Otávio Ferreira,Parque Industrial,2023-10-19
+226,Ana Ferreira,Bela Vista,2021-09-17
+227,Juliana Teixeira,Santa Cruz,2022-11-13
+228,Thiago Almeida,Bela Vista,2023-08-27
+229,Aline Freitas,Vila Rica,2020-02-22
+230,Camila Vieira,Jardim das Flores,2024-12-09
+231,Renato Souza,Jardim das Flores,2023-07-23
+232,Natália Carvalho,Vila Rica,2023-03-12
+233,Daniel Silva,Vila Nova,2021-03-04
+234,Simone Martins,Parque Industrial,2022-12-29
+235,Débora Ribeiro,Bela Vista,2022-02-24
+236,Isadora Carvalho,Santa Cruz,2025-05-16
+237,Sabrina Vieira,Centro,2020-04-09
+238,Ana Ribeiro,Bela Vista,2020-07-25
+239,Matheus Costa,Parque Industrial,2025-06-19
+240,Ana Silva,Vila Rica,2020-08-14
+241,Vanessa Almeida,Vila Nova,2020-07-23
+242,Felipe Gomes,Jardim das Flores,2024-07-06
+243,Larissa Souza,Vila Nova,2020-04-30
+244,Tatiane Souza,Centro,2025-03-27
+245,Caio Araújo,Jardim das Flores,2023-12-05
+246,Vinícius Mendes,Jardim das Flores,2024-06-18
+247,Bruno Souza,Centro,2020-03-14
+248,Patrícia Souza,Parque Industrial,2023-09-11
+249,Tatiane Lima,Jardim das Flores,2025-02-23
+250,Gabriela Vieira,Jardim das Flores,2023-07-20
+251,Marcos Campos,Jardim América,2024-04-16
+252,Caio Ribeiro,Vila Nova,2020-09-30
+253,Camila Nunes,Bela Vista,2021-03-05
+254,Simone Teixeira,Jardim América,2023-09-28
+255,Daniel Freitas,Vila Nova,2021-06-30
+256,Aline Cardoso,Parque Industrial,2021-05-29
+257,Rodrigo Campos,Bela Vista,2021-01-31
+258,Isadora Pereira,Centro,2021-06-06
+259,Lucas Cardoso,Santa Cruz,2023-12-20
+260,Débora Ferreira,Santa Cruz,2024-12-05
+261,Patrícia Ferreira,Parque Industrial,2025-09-20
+262,Eduarda Costa,Jardim América,2021-03-12
+263,Lucas Ferreira,Jardim América,2025-02-21
+264,Priscila Santos,Santa Cruz,2020-05-28
+265,Rodrigo Ribeiro,Bela Vista,2024-05-27
+266,Camila Lima,Jardim América,2020-01-11
+267,Marcos Ferreira,Parque Industrial,2021-06-01
+268,Vanessa Freitas,Parque Industrial,2020-07-20
+269,Tatiane Barbosa,Bela Vista,2023-09-12
+270,Paula Machado,Bela Vista,2022-06-12
+271,Natália Almeida,Jardim das Flores,2023-07-07
+272,Otávio Santos,Vila Rica,2023-01-18
+273,Felipe Martins,Parque Industrial,2020-01-22
+274,Paula Oliveira,Centro,2021-04-24
+275,Aline Souza,Bela Vista,2022-12-03
+276,Débora Mendes,Centro,2025-09-10
+277,Fernanda Moreira,Parque Industrial,2020-08-30
+278,Isadora Teixeira,Centro,2020-10-02
+279,Simone Mendes,Vila Nova,2022-04-21
+280,Vinícius Freitas,Jardim das Flores,2020-11-02
+281,Isadora Moreira,Jardim América,2020-01-03
+282,Priscila Campos,Jardim das Flores,2025-08-12
+283,Ana Machado,Jardim das Flores,2020-01-15
+284,Sabrina Almeida,Santa Cruz,2025-03-09
+285,Camila Cardoso,Santa Cruz,2021-09-20
+286,Matheus Rocha,Parque Industrial,2021-06-22
+287,Beatriz Ribeiro,Parque Industrial,2023-05-12
+288,Débora Freitas,Parque Industrial,2023-04-15
+289,Débora Gomes,Parque Industrial,2024-10-10
+290,Vinícius Ribeiro,Bela Vista,2020-08-27
+291,Gustavo Nunes,Parque Industrial,2024-08-13
+292,Otávio Teixeira,Parque Industrial,2023-10-31
+293,Débora Lima,Jardim das Flores,2024-05-02
+294,Aline Mendes,Bela Vista,2025-08-11
+295,Simone Cardoso,Jardim América,2021-12-12
+296,Thiago Mendes,Santa Cruz,2024-12-17
+297,Paula Souza,Jardim América,2021-04-27
+298,Camila Teixeira,Vila Nova,2020-07-21
+299,Leandro Souza,Parque Industrial,2023-10-23
+300,Gustavo Moreira,Vila Nova,2023-07-17
+301,Patrícia Vieira,Vila Rica,2025-01-06
+302,Juliana Souza,Centro,2022-08-27
+303,Gustavo Ribeiro,Vila Rica,2021-08-04
+304,Renato Cardoso,Vila Rica,2025-07-15
+305,Rodrigo Ferreira,Bela Vista,2025-03-28
+306,Tatiane Vieira,Jardim América,2020-01-19
+307,Beatriz Vieira,Bela Vista,2025-09-19
+308,Patrícia Almeida,Parque Industrial,2022-10-04
+309,Patrícia Campos,Vila Nova,2020-07-03
+310,Jorge Santos,Jardim das Flores,2022-03-14
+311,Rafael Martins,Parque Industrial,2025-03-29
+312,William Carvalho,Jardim das Flores,2020-03-27
+313,Mariana Carvalho,Jardim das Flores,2021-07-19
+314,Tatiane Oliveira,Centro,2021-11-24
+315,Débora Barbosa,Jardim América,2020-02-13
+316,Natália Teixeira,Santa Cruz,2021-12-13
+317,Sabrina Cardoso,Jardim América,2020-01-02
+318,Rodrigo Martins,Vila Rica,2023-10-31
+319,Carla Teixeira,Vila Rica,2022-03-06
+320,Otávio Nunes,Vila Rica,2020-06-12
+321,Gabriela Souza,Jardim América,2022-12-24
+322,Mariana Souza,Jardim América,2021-01-04
+323,Aline Gomes,Jardim América,2023-07-20
+324,William Silva,Parque Industrial,2021-03-30
+325,Paula Almeida,Jardim América,2024-04-04
+326,William Santos,Jardim América,2023-03-26
+327,Paula Campos,Centro,2023-05-18
+328,Paula Lima,Vila Rica,2022-03-15
+329,Isadora Vieira,Parque Industrial,2023-02-19
+330,Lucas Oliveira,Jardim América,2022-04-27
+331,Patrícia Moreira,Parque Industrial,2020-04-01
+332,Vanessa Silva,Bela Vista,2020-08-15
+333,Jorge Machado,Jardim América,2020-02-07
+334,Renato Nunes,Jardim América,2024-03-09
+335,Gustavo Araújo,Santa Cruz,2024-04-11
+336,Caio Mendes,Centro,2020-11-17
+337,Sabrina Martins,Bela Vista,2024-01-31
+338,Paula Rocha,Jardim América,2020-11-08
+339,Henrique Pereira,Centro,2020-10-25
+340,Letícia Ferreira,Centro,2021-04-17
+341,Gustavo Mendes,Parque Industrial,2020-12-01
+342,Eduarda Pereira,Vila Rica,2025-03-25
+343,Juliana Moreira,Centro,2025-08-08
+344,Carla Cardoso,Centro,2023-07-15
+345,Beatriz Lima,Vila Rica,2023-08-16
+346,Priscila Machado,Jardim das Flores,2025-04-10
+347,Fernanda Oliveira,Vila Nova,2022-02-25
+348,Jorge Pereira,Jardim América,2024-02-22
+349,Ana Moreira,Vila Rica,2024-01-13
+350,Renato Rocha,Centro,2023-05-16
+351,Lucas Moreira,Centro,2020-06-28
+352,Camila Pereira,Santa Cruz,2025-08-15
+353,Otávio Machado,Jardim das Flores,2020-04-29
+354,Aline Almeida,Santa Cruz,2023-06-30
+355,Otávio Moreira,Centro,2025-02-27
+356,William Ribeiro,Centro,2021-10-25
+357,Carla Nunes,Vila Rica,2020-11-14
+358,Débora Oliveira,Centro,2024-10-14
+359,Aline Machado,Jardim das Flores,2022-04-27
+360,Natália Oliveira,Vila Rica,2020-02-21
+361,Carla Freitas,Santa Cruz,2024-03-30
+362,Otávio Carvalho,Bela Vista,2021-08-09
+363,Camila Araújo,Santa Cruz,2023-01-16
+364,Caio Cardoso,Centro,2020-09-23
+365,Caio Costa,Jardim das Flores,2023-10-05
+366,Aline Barbosa,Vila Rica,2020-05-13
+367,Juliana Machado,Jardim das Flores,2024-11-29
+368,Rafael Pereira,Vila Rica,2020-06-08
+369,Matheus Vieira,Vila Rica,2024-12-01
+370,Jorge Barbosa,Vila Rica,2022-03-09
+371,Priscila Silva,Jardim América,2022-11-11
+372,Gustavo Martins,Parque Industrial,2023-01-21
+373,Isadora Lima,Centro,2023-08-20
+374,Letícia Pereira,Vila Rica,2022-05-18
+375,Thiago Rocha,Santa Cruz,2025-08-13
+376,Thiago Barbosa,Jardim das Flores,2022-12-07
+377,Daniel Carvalho,Vila Rica,2020-01-23
+378,Carla Machado,Bela Vista,2024-11-07
+379,Felipe Lima,Bela Vista,2021-07-23
+380,Patrícia Gomes,Parque Industrial,2024-09-24
+381,Leandro Vieira,Vila Rica,2023-09-15
+382,Juliana Mendes,Parque Industrial,2022-12-26
+383,Patrícia Martins,Centro,2022-12-21
+384,Thiago Souza,Jardim América,2023-04-11
+385,Ana Freitas,Centro,2020-05-19
+386,Felipe Santos,Jardim das Flores,2024-08-10
+387,Marcos Almeida,Jardim das Flores,2023-09-14
+388,Eduarda Almeida,Jardim América,2025-01-26
+389,Jorge Cardoso,Jardim das Flores,2024-08-11
+390,Lucas Silva,Vila Rica,2022-10-01
+391,Daniel Nunes,Jardim das Flores,2025-10-24
+392,Carla Martins,Jardim América,2021-09-04
+393,Tatiane Cardoso,Centro,2025-04-05
+394,Rodrigo Lima,Jardim das Flores,2021-04-22
+395,Isadora Silva,Bela Vista,2020-04-12
+396,Otávio Vieira,Santa Cruz,2020-12-21
+397,Isadora Souza,Jardim América,2025-10-09
+398,Leandro Ferreira,Centro,2025-09-17
+399,Letícia Gomes,Parque Industrial,2025-07-06
+400,Carla Santos,Parque Industrial,2021-08-06
+401,Bruno Mendes,Parque Industrial,2020-05-25
+402,Aline Ferreira,Parque Industrial,2022-04-24
+403,Renato Pereira,Vila Rica,2020-10-06
+404,Henrique Barbosa,Santa Cruz,2020-12-16
+405,Renato Almeida,Parque Industrial,2022-05-26
+406,Carla Mendes,Centro,2022-10-29
+407,Leandro Costa,Parque Industrial,2021-08-28
+408,Bruno Barbosa,Jardim América,2020-10-10
+409,Mariana Vieira,Parque Industrial,2023-06-08
+410,Camila Machado,Santa Cruz,2024-05-21
+411,Thiago Araújo,Centro,2021-07-21
+412,Fernanda Freitas,Parque Industrial,2024-03-08
+413,Simone Gomes,Centro,2023-08-13
+414,Priscila Freitas,Vila Rica,2023-01-28
+415,Vanessa Vieira,Santa Cruz,2024-05-31
+416,Carla Carvalho,Bela Vista,2022-06-21
+417,Larissa Cardoso,Jardim América,2020-02-21
+418,Patrícia Carvalho,Centro,2022-09-07
+419,Matheus Nunes,Parque Industrial,2022-12-14
+420,William Barbosa,Parque Industrial,2024-03-30
+421,Leandro Lima,Jardim das Flores,2025-09-04
+422,Leandro Nunes,Vila Nova,2025-02-28
+423,Priscila Ribeiro,Parque Industrial,2022-08-07
+424,Tatiane Machado,Jardim das Flores,2020-02-28
+425,Larissa Teixeira,Vila Rica,2021-10-16
+426,Aline Carvalho,Bela Vista,2024-11-04
+427,Tatiane Rocha,Jardim das Flores,2020-11-29
+428,Renato Oliveira,Centro,2020-09-25
+429,Henrique Ferreira,Vila Nova,2023-11-22
+430,Mariana Santos,Centro,2020-03-08

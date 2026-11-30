@@ -1,0 +1,559 @@
+id_animal,id_tutor,nome,especie,raca,porte,idade_anos,peso_kg
+1,1,Mel,Gato,Siamês,P,5,3.2
+2,2,Cookie,Cão,Golden Retriever,G,2,35.2
+3,3,Jade,Gato,Siamês,M,1,5.8
+4,4,Bento,Cão,Lhasa Apso,Pequeno,14,8.3
+5,5,Belinha,Cão,Shih Tzu,P,2,7.1
+6,6,Pandora,Cão,Shih Tzu,P,12,4.1
+7,6,Belinha,Cão,SRD,G,3,29.2
+8,7,Bidu,Cão,Spitz Alemão,P,1,3.2
+9,8,Bidu,Cão,Border Collie,M,1,18.6
+10,9,Duque,Cão,Maltês,P,9,
+11,10,Tom,Gato,Siamês,M,7,7.8
+12,11,Pretinha,Cão,SRD,P,2,8.2
+13,12,Rex,Cão,SRD,G,4,24.0
+14,12,Princesa,Cão,Lhasa Apso,P,1,3.0
+15,12,Chico,CÃO,Shih Tzu,P,11,
+16,13,Amora,Cão,Cocker Spaniel,M,10,17.8
+17,14,Pipoca,Cão,Poodle Toy,P,9,8.0
+18,15,Pipoca,Cão,Pastor Alemão,G,10,36.2
+19,16,Babi,Cão,Golden Retriever,G,1,23.3
+20,17,Café,Cão,Rottweiler,GG,1,62.4
+21,18,Billy,Gato,SRD,P,12,3.8
+22,18,Pandora,Cão,Bulldog Francês,M,6,16.6
+23,19,Thor,Cão,Pinscher,P,12,9.5
+24,20,Floquinho,Cachorro,Lhasa Apso,P,2,5.3
+25,21,Princesa,Gato,SRD,M,2,5.3
+26,21,Zeca,Cão,Pinscher,P,7,4.0
+27,22,Cookie,Cão,Maltês,P,5,3.7
+28,23,Luna,Cão,Yorkshire,P,4,2.8
+29,23,Lua,Cão,Shih Tzu,P,6,5.2
+30,24,Belinha,Cão,Poodle Toy,P,11,8.5
+31,25,Theo,Cão,Lhasa Apso,P,8,4.2
+32,26,Toby,Cão,SHIH TZU,P,14,3.4
+33,27,Thor,Cão,Lhasa Apso,P,8,4.4
+34,28,Bidu,Gato,SRD,P,8,4.2
+35,29,Toby,Cão,Poodle Toy,P,4,7.5
+36,30,Paçoca,Cão,SRD,M,5,13.2
+37,31,Mel,Cão,Maltês,P,3,4.2
+38,32,Pipoca,Cão,Yorkshire,P,1,7.4
+39,33,Maya,CÃO,Pastor Alemão,G,5,22.7
+40,34,Belinha,Cão,SRD,G,5,37.2
+41,34,Nina,Cão,Pastor Alemão,G,3,32.5
+42,35,Chico,Cão,SRD,médio,5,12.1
+43,36,Pretinha,Cão,SRD,M,6,18.8
+44,36,Mingau,Cão,Poodle Toy,P,8,6.5
+45,37,Lola,Cão,SRD,G,5,
+46,38,Paçoca,Cão,Labrador,G,4,21.0
+47,39,Bento,Gato,Siamês,P,13,
+48,40,Paçoca,Cão,Spitz Alemão,P,6,7.5
+49,40,Meg,Cão,Shih Tzu,P,2,8.3
+50,41,Meg,Gato,Maine Coon,P,8,3.5
+51,41,Rex,Cão,Shih Tzu,P,5,5.1
+52,42,Maya,Cão,SRD,G,2,23.1
+53,42,Café,Cão,Husky Siberiano,G,5,35.5
+54,42,Jade,Cão,Golden Retriever,G,5,25.6
+55,43,Frida,Cão,Maltês,P,8,9.1
+56,44,Simba,Cão,Spitz Alemão,Pequeno,1,5.9
+57,45,Meg,Cão,Dogue Alemão,gigante,5,50.6
+58,46,Amora,Cão,SRD,Pequeno,14,7.0
+59,47,Tom,Cachorro,SRD,M,7,19.4
+60,48,Tom,Gato,Persa,M,1,5.3
+61,49,Maya,Gato,Siamês,P,7,4.2
+62,49,Pantera,Cão,Poodle Toy,P,7,4.8
+63,49,Mia,Gato,Maine Coon,Pequeno,8,3.4
+64,50,Jade,Cão,Maltês,P,8,7.8
+65,51,Mia,Cão,Maltês,P,1,8.7
+66,52,Fred,Canino,Bulldog Francês,M,6,15.0
+67,53,Frida,Cão,Husky Siberiano,G,1,31.7
+68,54,Lua,Cão,Bulldog Francês,M,5,19.7
+69,55,Zeca,Cão,Husky Siberiano,G,1,20.7
+70,56,Paçoca,Gato,Persa,P,9,4.3
+71,57,Thor,Cão,Cocker Spaniel,M,4,17.1
+72,58,Pretinha,Cão,Maltês,P,3,6.3
+73,58,Lola,Cão,Bulldog Francês,M,7,11.9
+74,59,Café,Cão,Labrador,G,10,34.5
+75,59,Floquinho,Cão,SRD ,P,4,6.1
+76,60,Babi,Cão,Spitz Alemão,P,10,7.8
+77,61,Max,Cão,SRD,P,1,"9,3"
+78,61,Pantera,Cão,Spitz Alemão,P,3,8.4
+79,62,Nina,Cão,Pastor Alemão,G,1,37.4
+80,62,Pipoca,Cão,Lhasa Apso,P,5,8.1
+81,62,Luna,Cão,Yorkshire,P,11,7.7
+82,63,Babi,Cão,Cocker Spaniel,M,1,11.7
+83,64,Simba,Cão,Shih Tzu,P,5,9.2
+84,65,Pretinha,Cão,Maltês,P,4,4.0
+85,66,Bob,Cão,Shih Tzu,P,8,6.7
+86,67,Lola,Gato,Maine Coon,P,8,4.5
+87,68,Floquinho,Gato,Maine Coon,P,3,3.8
+88,69,Bidu,Cão,Maltês,P,4,8.1
+89,70,Jade,Cão,Poodle Toy,P,6,2.6
+90,70,Pipoca,Cão,Poodle Toy,P,12,8.7
+91,70,Nina,Cão,Border Collie,M,7,13.3
+92,71,Floquinho,Cão,Spitz Alemão,Pequeno,3,3.4
+93,72,Lua,Cão,SRD,G,6,22.0
+94,73,Kiara,Cão,Pinscher,P,14,6.6
+95,74,Lola,Cão,Beagle,M,4,10.5
+96,75,Frida,Cão,Yorkshire,P,7,8.4
+97,76,Lola,Cão,Pinscher,P,3,2.6
+98,77,Maya,Cão,SRD,P,7,4.2
+99,77,Pipoca,Cão,Spitz Alemão,P,5,8.9
+100,78,Mingau,Cão,border collie,M,4,
+101,79,Bento,Cão,SRD,G,5,37.3
+102,79,Zeca,Cão,Shih Tzu,P,4,4.8
+103,80,Bob,Gato,Maine Coon,Pequeno,2,3.7
+104,80,Cookie,Cão,Shih Tzu,P,11,5.6
+105,81,Frida,Cão,Labrador,G,4,36.9
+106,82,Meg,Cão,Beagle,M,8,11.8
+107,83,Lua,Cachorro,Rottweiler,GG,3,62.4
+108,84,Cookie,Gato,SRD,P,3,4.3
+109,84,Simba,Cão,SRD,P,5,3.4
+110,85,Lola,Cão,Lhasa Apso,P,3,4.8
+111,86,Kiara,Cão,Border Collie,M,8,15.6
+112,87,Pandora,Cão,Bulldog Francês,M,5,12.9
+113,88,Meg,Gato,Persa,P,4,4.0
+114,89,Max,Gato,SRD,P,10,4.5
+115,90,Café,Cão,Spitz Alemão,P,6,6.0
+116,90,Pandora,Cão,SRD,M,4,19.9
+117,91,Simba,Cão,Spitz Alemão,P,1,5.9
+118,92,Bob,Cão,Bulldog Francês,M,6,16.1
+119,93,Babi,Cão,São Bernardo,GG,12,50.9
+120,94,Mingau,Gato,SRD,P,10,3.5
+121,95,Meg,Cão,Cocker Spaniel,M,12,16.0
+122,96,Chico,Canino,Pinscher,P,13,4.8
+123,97,Luna,Cão,SRD,P,11,8.8
+124,98,Rex,Cão,Cocker Spaniel,médio,1,
+125,99,Billy,Cão,Pastor Alemão,G,3,38.1
+126,100,Pretinha,Cão,Labrador,G,1,37.5
+127,100,Mia,Cão,SRD,P,3,8.9
+128,100,Bolt,Cão,Poodle Toy,P,12,3.2
+129,101,Chico,Cão,Shih Tzu,P,2,4.9
+130,102,Max,Cão,Beagle,M,3,10.2
+131,102,Bidu,Cão,Beagle,M,3,17.8
+132,103,Belinha,Cão,Bulldog Francês,M,7,14.3
+133,104,Pretinha,Cão,Border Collie,M,4,15.5
+134,105,Lola,Cão,SRD,M,9,15.8
+135,106,Jade,Cão,Yorkshire,P,9,3.0
+136,106,Theo,Gato,SRD,P,4,3.6
+137,106,Bob,Cão,Lhasa Apso,P,10,4.6
+138,107,Tom,Cão,Pastor Alemão,G,2,26.8
+139,107,Mingau,Cão,Shih Tzu,P,1,8.0
+140,108,Bolt,Cão,Poodle Toy,P,5,3.7
+141,109,Mingau,Cão,Yorkshire,P,2,9.6
+142,110,Rex,Cão,Yorkshire,P,13,7.6
+143,111,Babi,Cão,Rottweiler,GG,6,62.1
+144,112,Nina,Cão,Pastor Alemão,G,2,24.0
+145,112,Pandora,Cão,Shih Tzu,P,14,8.6
+146,112,Toby,Cão,Bulldog Francês,M,10,18.9
+147,113,Lola,Cão,Pinscher,P,14,6.0
+148,114,Maya,Cão,Pinscher,P,5,7.3
+149,114,Lola,Cão,SRD,G,9,None
+150,115,Zeca,Cão,SRD,P,10,9.2
+151,116,Mingau,Gato,SRD,M,7,5.5
+152,117,Pantera,Cão,SRD,M,6,12.1
+153,118,Mia,Cão,bulldog francês,M,8,14.5
+154,119,Rex,Cão,SRD,M,5,13.5
+155,120,Mia,Gato,Persa,P,5,4.7
+156,121,Duque,Cão,Pastor Alemão,G,13,20.5
+157,121,Pretinha,Canino,Beagle ,M,6,10.5
+158,121,Theo,Gato,SRD,P,8,4.8
+159,122,Pantera,Gato,Siamês,P,15,3.6
+160,123,Chico,Gato,Siamês,Pequeno,1,3.1
+161,123,Pandora,Canino,SRD,P,12,3.5
+162,124,Chico,Cão,MALTÊS,P,1,6.1
+163,125,Bob,Cão,SRD,M,3,15.8
+164,126,Lua,Cão,Shih Tzu,P,5,3.9
+165,127,Pretinha,Canino,yorkshire,P,6,6.4
+166,127,Zeca,cão,SRD,P,4,5.1
+167,128,Pandora,Cão,SRD,G,8,24.1
+168,128,Floquinho,CÃO,SRD,G,2,25.5
+169,129,Princesa,Cão,Cocker Spaniel,M,6,12.0
+170,129,Maya,Gato,Siamês,P,1,3.5
+171,130,Pretinha,Cão,SRD,P,2,"9,8"
+172,131,Luna,Cão,Lhasa Apso,P,8,6.5
+173,132,Billy,Cão,Maltês ,P,1,9.1
+174,132,Tom,Cão,spitz alemão,P,6,9.9
+175,132,Mia,Gato,SRD,P,2,3.4
+176,133,Fred,CÃO,Poodle Toy,P,6,8.7
+177,134,Thor,Cão,Labrador,G,8,26.0
+178,135,Simba,Gato,Maine Coon,P,8,4.5
+179,136,Paçoca,Cão,SRD,P,9,9.3
+180,137,Floquinho,CÃO,SRD,P,3,9.3
+181,138,Duque,Cão,Pastor Alemão,G,5,36.2
+182,139,Nina,Cão,Border Collie,M,5,10.7
+183,140,Lua,Gato,Maine Coon,P,7,5.0
+184,141,Toby,Cão,Labrador,G,4,33.1
+185,142,Belinha,Cão,Bulldog Francês,M,10,15.3
+186,142,Lua,Gato,Maine Coon,Pequeno,1,4.5
+187,142,Luna,Cão,Labrador,G,2,24.1
+188,143,Bento,Cão,Golden Retriever,G,15,22.8
+189,144,Princesa,Cão,São Bernardo,GG,3,52.4
+190,145,Lua,Cão,Bulldog Francês,M,4,17.9
+191,146,Princesa,Cão,Golden Retriever,G,14,31.2
+192,147,Mingau,Cão,Lhasa Apso,P,4,2.9
+193,147,Chico,Cão,SRD,P,3,4.1
+194,148,Simba,Cão,Bulldog Francês,M,6,19.2
+195,148,Jade,Cão,Maltês ,P,11,5.2
+196,149,Café,Gato,Maine Coon,M,3,
+197,150,Tom,Cão,Pinscher,P,10,4.4
+198,151,Nina,Cão,Rottweiler,GG,10,55.7
+199,152,Pantera,Gato,Persa,P,7,3.7
+200,153,Cookie,Canino,Maltês,P,10,2.6
+201,154,Belinha,Cão,Pinscher,P,5,9.7
+202,154,Luna,Cão,SRD,M,15,10.8
+203,155,Pipoca,Gato,Maine Coon,M,6,7.4
+204,156,Luna,Cão,Bulldog Francês,M,6,19.0
+205,157,Billy,Cão,Shih Tzu,P,6,4.7
+206,157,Fred,Cão,Labrador,G,9,27.7
+207,158,Frida,Cachorro,Bernese,GG,4,69.1
+208,159,Belinha,Cão,Beagle,M,3,17.7
+209,160,Frida,Cão,Shih Tzu,P,5,"9,6"
+210,161,Lua,Cão,PINSCHER,P,1,9.0
+211,162,Cookie,Gato,SRD,P,1,4.0
+212,163,Thor,Cão,Lhasa Apso,P,2,5.9
+213,163,Cookie,Cão,SRD,M,5,18.6
+214,164,Tom,GATO,SRD,P,8,3.6
+215,165,Mel,Cão,Border Collie,M,9,11.8
+216,166,Babi,Gato,SRD,P,8,4.3
+217,167,Pipoca,Cão,SRD,P,12,7.0
+218,168,Duque,Cão,Golden Retriever,G,3,"20,2"
+219,168,Café,Cão,Cocker Spaniel,M,4,14.5
+220,168,Fred,Gato,Persa,médio,5,5.3
+221,169,Bidu,Cão,Spitz Alemão,Pequeno,4,4.9
+222,170,Toby,Cão,Spitz Alemão ,P,5,
+223,171,Nina,Cão,Lhasa Apso,P,9,4.0
+224,172,Café,Cão,Pinscher,P,7,7.0
+225,173,Toby,Cão,Bulldog Francês,M,4,11.2
+226,173,Toby,Gato,Siamês,P,4,3.3
+227,174,Thor,Gato,Persa,P,11,4.2
+228,175,Mel,Cão,Bulldog Francês,M,1,14.9
+229,176,Billy,Cão,SRD,M,6,15.0
+230,177,Bolt,Canino,Lhasa Apso,P,15,4.7
+231,178,Mia,CÃO,SRD ,M,7,17.1
+232,179,Duque,Cão,Maltês,P,3,4.7
+233,180,Belinha,Cão,Yorkshire,P,8,4.4
+234,180,Nina,Cão,maltês,P,4,7.2
+235,180,Rex,Cão,SRD,P,8,8.1
+236,181,Paçoca,Cão,Husky Siberiano,G,14,28.0
+237,182,Jade,Cão,Shih Tzu,P,7,2.8
+238,183,Frida,Cão,Labrador,G,12,23.2
+239,183,Bento,Cão,Yorkshire,P,7,2.9
+240,183,Bento,Gato,SRD,P,2,4.0
+241,184,Pipoca,Cão,Shih Tzu,P,1,4.2
+242,184,Nina,Cão,Yorkshire,P,8,7.3
+243,184,Max,Gato,Persa,P,3,3.7
+244,185,Pandora,Gato,Maine Coon,P,13,3.8
+245,185,Mingau,CÃO,Cocker Spaniel,M,7,15.5
+246,186,Tom,Cão,Lhasa Apso,P,2,6.2
+247,187,Toby,Gato,Siamês,M,6,6.3
+248,187,Paçoca,Cão,Golden Retriever,G,1,31.7
+249,188,Fred,Gato,Siamês,P,1,3.3
+250,189,Cookie,Cão,São Bernardo,GG,1,41.7
+251,190,Maya,Cão,Cocker Spaniel ,M,4,15.0
+252,191,Billy,Gato,SRD,M,3,6.6
+253,191,Rex,Cão,Beagle,M,6,15.0
+254,192,Babi,Gato,SRD,M,5,5.7
+255,193,Rex,Cão,Labrador,G,1,25.4
+256,194,Fred,Gato,SRD,P,4,4.5
+257,194,Belinha,Gato,Siamês,P,9,4.6
+258,194,Belinha,Cão,Lhasa Apso,P,6,8.0
+259,195,Maya,Gato,Maine Coon,P,2,4.5
+260,195,Bento,Cão,São Bernardo,GG,2,61.3
+261,195,Café,Cão,Bulldog Francês,M,9,14.6
+262,196,Pandora,Gato,SRD,P,4,4.9
+263,197,Bidu,Cão,Yorkshire,P,4,5.9
+264,197,Fred,Cão,Maltês,P,10,6.0
+265,198,Bob,Cão,Lhasa Apso,Pequeno,4,9.8
+266,198,Princesa,Cão,Rottweiler,GG,10,68.6
+267,199,Fred,Cão,São Bernardo,GG,5,45.9
+268,200,Bob,Cão,Pinscher,P,12,3.4
+269,200,Cookie,Cão,Pastor Alemão,G,4,29.9
+270,201,Pretinha,Cão,Maltês,P,11,6.2
+271,202,Floquinho,Cão,Pastor Alemão,G,4,35.6
+272,203,Maya,Cão,Maltês,P,15,2.9
+273,204,Bento,Cão,SRD,G,15,21.1
+274,205,Kiara,Cachorro,bulldog francês,M,1,19.1
+275,206,Maya,Gato,SRD,P,3,3.5
+276,207,Max,Cão,Labrador,G,2,21.2
+277,208,Tom,Cão,Yorkshire,P,5,8.0
+278,209,Toby,Cão,Maltês,P,3,8.0
+279,210,Tom,Cão,Husky Siberiano,G,6,"24,4"
+280,211,Bolt,Cão,SRD,G,11,32.8
+281,212,Tom,gato,Persa,P,11,4.9
+282,213,Pipoca,Gato,SRD,M,3,5.1
+283,214,Mia,Cão,SRD,G,12,20.6
+284,215,Meg,Cão,SRD,M,8,15.4
+285,215,Cookie,Gato,Persa,Pequeno,4,3.3
+286,215,Simba,Cão,Shih Tzu,P,2,2.7
+287,216,Babi,Cão,SRD,P,4,5.4
+288,217,Floquinho,Gato,SRD,P,4,3.2
+289,218,Fred,Cão,Husky Siberiano,G,5,37.6
+290,218,Pantera,Cão,SRD,P,8,8.5
+291,218,Lola,Cão,Yorkshire,P,10,"9,8"
+292,219,Princesa,Cão,Golden Retriever,G,6,21.7
+293,219,Maya,Cão,Shih Tzu,P,7,8.4
+294,220,Lua,Cão,Maltês,P,11,9.0
+295,220,Max,Cão,Bulldog Francês,M,3,10.4
+296,221,Pipoca,Cão,Maltês,P,10,4.8
+297,221,Lua,Cão,Spitz Alemão,P,4,8.3
+298,222,Duque,Cão,Husky Siberiano,G,1,35.8
+299,222,Amora,Cão,Border Collie,M,2,10.3
+300,223,Belinha,Cão,SRD,M,8,19.2
+301,224,Mia,Cão,Shih Tzu,P,4,4.6
+302,225,Toby,Cão,Shih Tzu,P,2,6.1
+303,226,Maya,Cão,Maltês,P,-1,4.1
+304,227,Frida,Canino,Shih Tzu,P,4,6.1
+305,228,Mingau,Cão,Shih Tzu,P,9,8.5
+306,229,Billy,Cão,Poodle Toy,P,7,8.0
+307,229,Kiara,Cão,SRD,M,9,15.3
+308,229,Lola,Cão,Husky Siberiano,G,2,23.6
+309,230,Zeca,Cão,Pastor Alemão,G,4,35.8
+310,231,Bob,Gato,Maine Coon,P,4,3.8
+311,232,Toby,Cão,Shih Tzu,P,7,6.2
+312,233,Cookie,Gato,SRD,P,5,3.3
+313,234,Belinha,Cão,Husky Siberiano,Grande,8,23.8
+314,235,Maya,Cão,Maltês,P,6,5.9
+315,236,Lola,Gato,Persa,M,3,5.1
+316,236,Luna,Gato,SRD,P,7,
+317,237,Princesa,Cão,Shih Tzu,P,4,5.6
+318,238,Simba,Cão,Shih Tzu,P,7,6.3
+319,239,Pretinha,Cão,SRD,P,3,6.2
+320,240,Bento,Felino,Maine Coon,P,11,4.4
+321,241,Luna,Cão,Pinscher,P,2,5.7
+322,241,Frida,Cão,Pinscher,P,13,9.2
+323,242,Lua,Cachorro,Poodle Toy,P,-1,7.7
+324,243,Kiara,Cão,Spitz Alemão,P,4,3.9
+325,244,Billy,Cão,SRD,P,6,8.3
+326,245,Pantera,Cão,Poodle Toy,P,10,3.6
+327,246,Babi,Cão,Maltês,P,3,2.9
+328,246,Pandora,Cão,Spitz Alemão,P,6,3.2
+329,247,Jade,Cão,Dogue Alemão,GG,6,66.7
+330,247,Pantera,Cão,Lhasa Apso,P,4,"8,8"
+331,248,Pipoca,Cão,SRD,médio,6,12.9
+332,249,Amora,Gato,Persa,P,10,3.4
+333,250,Maya,Cão,Border Collie,M,6,11.3
+334,250,Toby,Cão,Spitz Alemão ,P,9,9.4
+335,251,Belinha,Cão,Poodle Toy,P,7,5.6
+336,252,Pandora,Cão,Bulldog Francês,M,6,18.4
+337,253,Pandora,Cão,Yorkshire,P,8,6.3
+338,254,Pipoca,Cão,SRD,M,1,14.2
+339,255,Floquinho,Cão,Shih Tzu,P,3,7.7
+340,255,Princesa,Gato,Maine Coon,M,3,6.7
+341,255,Babi,Cão,SRD,Grande,8,25.8
+342,256,Rex,Cão,Labrador,G,8,38.2
+343,257,Luna,Cão,Yorkshire,P,2,8.0
+344,258,Pantera,Cão,yorkshire,P,7,9.5
+345,259,Floquinho,Cão,SRD,M,5,15.1
+346,260,Thor,Cão,husky siberiano,G,6,29.5
+347,261,Simba,Cão,Shih Tzu,P,6,5.4
+348,261,Luna,Cão,Husky Siberiano,G,5,36.1
+349,261,Floquinho,Cão,Shih Tzu,P,2,
+350,262,Nina,Cão,SRD,G,7,"35,5"
+351,262,Toby,Gato,SRD,P,1,3.1
+352,263,Pantera,Cachorro,Poodle Toy,P,6,7.5
+353,264,Bolt,Gato,SRD,P,3,4.2
+354,264,Theo,Cão,Yorkshire,P,2,6.5
+355,265,Thor,Cão,SRD,G,13,33.0
+356,266,Duque,Cão,Pinscher,P,11,4.1
+357,267,Princesa,Cão,Beagle,médio,12,18.5
+358,268,Simba,Cão,Yorkshire,P,3,7.5
+359,269,Pandora,Gato,SRD,P,2,4.9
+360,270,Meg,Gato,Persa,P,4,3.9
+361,270,Lola,Gato,SRD,P,10,"4,7"
+362,271,Theo,Cão,SRD,G,7,20.6
+363,272,Jade,Gato,Siamês,P,3,4.5
+364,273,Mia,Cão,Cocker Spaniel,M,2,17.6
+365,273,Kiara,CÃO,Cocker Spaniel,M,5,17.4
+366,274,Luna,Cão,Pastor Alemão,G,5,29.4
+367,275,Café,Cão,Cocker Spaniel,M,4,13.8
+368,275,Theo,Cão,Bulldog Francês,M,3,19.7
+369,276,Max,Gato,SRD,P,3,4.0
+370,277,Lua,Cão,Spitz Alemão,P,7,6.1
+371,278,Billy,Gato,SRD,P,5,4.0
+372,278,Bolt,Cão,SRD,M,1,12.8
+373,279,Chico,Cão,SRD,P,8,4.5
+374,279,Amora,Cão,Poodle Toy,P,2,5.4
+375,280,Fred,Cão,SRD,M,9,15.3
+376,281,Pretinha,Cão,SRD,P,12,5.7
+377,282,Lua,Canino,Golden Retriever,G,11,25.7
+378,283,Cookie,Cachorro,Pinscher,P,2,5.6
+379,284,Pretinha,Cão,lhasa apso,P,9,5.6
+380,285,Mia,Cão,Shih Tzu,P,5,8.1
+381,285,Bob,Cão,SRD,P,8,7.1
+382,286,Mingau,Cão,Bulldog Francês,M,6,16.1
+383,287,Frida,Cão,Shih Tzu,P,1,"9,8"
+384,288,Princesa,Cão,Shih Tzu,P,8,6.6
+385,289,Duque,Gato,Siamês,M,2,5.0
+386,290,Pretinha,Cão,SRD,M,4,"14,4"
+387,290,Mel,Cão,Bernese,GG,11,
+388,291,Belinha,Cão,SRD,P,10,2.6
+389,291,Pretinha,Cão,Bulldog Francês,M,12,10.8
+390,292,Belinha,Gato,SRD,P,3,3.4
+391,293,Pretinha,Cão,SRD,M,13,18.6
+392,294,Lola,Cão,Labrador,G,9,28.0
+393,295,Thor,Cão,Shih Tzu,P,5,7.7
+394,295,Princesa,Cão,Pinscher,P,3,
+395,296,Bolt,Cão,Pinscher,P,5,5.2
+396,297,Toby,Felino,Maine Coon,M,9,5.4
+397,297,Tom,Gato,Maine Coon,M,8,6.6
+398,298,Rex,Cachorro,Shih Tzu,P,4,5.9
+399,299,Duque,Cão,SRD,M,4,12.8
+400,300,Nina,Cão,Pastor Alemão,G,6,32.6
+401,300,Theo,Cão,Maltês,P,7,7.8
+402,301,Fred,Gato,Maine Coon,P,3,3.5
+403,302,Fred,Cão,Golden Retriever,G,7,22.1
+404,303,Pandora,Gato,SRD,M,4,5.1
+405,304,Billy,Cão,Border Collie,M,7,16.0
+406,305,Lola,Cão,Shih Tzu,P,9,6.4
+407,306,Princesa,Cão,Husky Siberiano,G,5,27.5
+408,306,Zeca,Cão,SRD,M,4,13.9
+409,307,Lola,Cão,Pastor Alemão,G,1,23.8
+410,308,Frida,Gato,SRD,M,2,5.6
+411,309,Luna,Cão,Spitz Alemão,P,5,10.0
+412,310,Bidu,gato,SRD,M,10,7.5
+413,311,Pretinha,Gato,SRD,P,14,4.0
+414,312,Bidu,Cão,Shih Tzu,P,3,9.0
+415,313,Fred,Cão,Bernese,GG,2,60.7
+416,314,Pandora,Cão,SRD,M,5,11.1
+417,315,Floquinho,Gato,Persa,M,6,7.1
+418,316,Bolt,Cão,Husky Siberiano,G,6,23.2
+419,317,Nina,Cão,Bulldog Francês,M,3,17.8
+420,318,Maya,Gato,persa,P,2,
+421,318,Tom,Gato,SRD,M,3,7.6
+422,319,Thor,Cão,Pinscher,P,8,4.2
+423,320,Bob,gato,Persa,P,9,4.6
+424,320,Paçoca,Cão,Shih Tzu,P,1,8.8
+425,321,Pipoca,Cão,Yorkshire,P,6,6.7
+426,322,Pandora,Cão,Border Collie,M,4,14.4
+427,323,Zeca,Cão,SRD,Pequeno,9,4.1
+428,323,Mingau,Cão,Rottweiler,GG,14,61.8
+429,324,Duque,Gato,Maine Coon,M,12,7.5
+430,324,Zeca,Cão,Shih Tzu,P,2,6.0
+431,325,Billy,Cão,Pinscher,P,2,8.4
+432,326,Bidu,Gato,SRD,P,5,4.8
+433,327,Max,cão,SRD,P,6,2.8
+434,328,Lola,Cão,Poodle Toy ,P,4,4.7
+435,328,Duque,Cão,Border Collie,M,1,14.0
+436,329,Cookie,Cão,SRD,P,1,4.3
+437,330,Kiara,Gato,Maine Coon,P,4,3.0
+438,331,Pantera,Cão,Golden Retriever,G,1,22.2
+439,332,Zeca,Gato,Siamês,P,6,3.4
+440,333,Pantera,Cão,Yorkshire,P,3,3.0
+441,334,Babi,Cão,Labrador,G,1,37.3
+442,335,Mel,Cão,Lhasa Apso,P,5,6.3
+443,336,Frida,Cão,Cocker Spaniel,M,14,20.0
+444,337,Pantera,Cão,Yorkshire,P,4,3.2
+445,338,Café,Cão,SRD,P,7,3.5
+446,338,Lola,Cão,Labrador,G,11,"33,8"
+447,338,Pandora,Cão,SRD,G,12,38.7
+448,339,Frida,Cão,Poodle Toy,P,9,4.8
+449,339,Frida,Gato,SRD,P,7,4.5
+450,340,Rex,Cão,SRD,P,5,8.8
+451,341,Amora,Cão,Dogue Alemão,GG,3,68.5
+452,342,Babi,Cão,Pastor Alemão,G,1,28.1
+453,343,Floquinho,Cão,Golden Retriever,G,3,37.6
+454,344,Pantera,Cão,Labrador,G,5,29.2
+455,345,Bolt,Cão,SRD,P,5,3.5
+456,346,Bidu,Cão,Labrador,G,2,34.4
+457,347,Max,Cão,Labrador,G,8,"31,3"
+458,348,Lola,Cão,Dogue Alemão,GG,2,58.8
+459,349,Café,Cão,Husky Siberiano,G,3,37.7
+460,350,Toby,Cachorro,Border Collie ,médio,3,18.2
+461,351,Mingau,Cão,Maltês,P,8,7.1
+462,352,Cookie,Gato,SRD,P,10,4.8
+463,352,Maya,Gato,SRD,P,3,4.4
+464,353,Simba,Cão,Beagle,M,8,14.8
+465,354,Pantera,Cão,Spitz Alemão,P,2,6.2
+466,354,Bidu,Cão,Shih Tzu,P,7,2.7
+467,355,Zeca,Cão,Beagle,M,8,"16,4"
+468,356,Chico,Canino,Shih Tzu,P,3,8.7
+469,357,Maya,Cão,Poodle Toy,P,1,9.5
+470,357,Chico,Cão,SRD,P,6,2.6
+471,358,Mingau,Cão,Cocker Spaniel,M,4,15.7
+472,359,Bidu,Cão,Maltês,P,4,4.1
+473,360,Pandora,Gato,Persa,Pequeno,6,4.5
+474,360,Luna,Cão,Husky Siberiano,G,2,33.5
+475,361,Meg,Gato,Maine Coon,P,1,4.5
+476,362,Thor,Cão,Bulldog Francês,M,3,11.5
+477,363,Meg,Cão,Labrador,G,2,31.5
+478,364,Mingau,Cão,Shih Tzu,P,4,3.1
+479,365,Jade,Cão,Yorkshire,P,9,3.2
+480,365,Max,Cachorro,Bulldog Francês,M,13,14.7
+481,365,Chico,Cão,Pastor Alemão,Grande,12,23.7
+482,366,Lola,Cão,Labrador,G,7,35.4
+483,367,Mia,Cão,Poodle Toy,P,3,4.3
+484,367,Chico,Cão,Poodle Toy,P,5,8.4
+485,368,Theo,Cão,Shih Tzu,P,2,8.7
+486,369,Thor,Felino,SRD,P,11,4.8
+487,370,Kiara,Cão,Maltês,P,12,9.4
+488,371,Princesa,Cão,SRD,Pequeno,1,9.8
+489,371,Theo,Cão,Golden Retriever,G,8,24.7
+490,372,Lua,Cão,Poodle Toy,P,4,8.8
+491,373,Lua,Cão,Cocker Spaniel,médio,7,10.8
+492,374,Belinha,Cão,Shih Tzu,P,10,6.8
+493,375,Fred,GATO,SRD,P,5,3.2
+494,376,Café,Cão,SRD,M,7,10.8
+495,377,Simba,Cão,Bulldog Francês,M,13,14.2
+496,378,Pantera,CÃO,Shih Tzu,P,3,7.4
+497,379,Café,Cão,Golden Retriever,G,7,34.8
+498,380,Mingau,Cão,Labrador,G,14,39.7
+499,381,Bidu,Gato,SRD,P,3,3.1
+500,382,Simba,Cão,Yorkshire,Pequeno,5,6.5
+501,383,Frida,Cão,Poodle Toy,P,7,7.1
+502,384,Toby,Cão,Lhasa Apso,P,8,6.4
+503,385,Amora,CÃO,Bulldog Francês ,M,3,12.2
+504,386,Billy,Gato,SRD,M,9,6.1
+505,387,Pandora,Cão,Poodle Toy,P,8,7.7
+506,388,Amora,Gato,SRD,M,1,5.5
+507,389,Bolt,Cão,Shih Tzu,P,8,3.0
+508,389,Chico,Gato,SRD,P,3,4.3
+509,390,Pretinha,Cão,Golden Retriever,G,1,30.8
+510,391,Amora,Cão,Spitz Alemão,P,3,8.2
+511,392,Amora,Cão,Shih Tzu,P,5,9.1
+512,392,Floquinho,Gato,Siamês,P,4,3.5
+513,393,Maya,Gato,SRD,P,3,"3,8"
+514,394,Belinha,Gato,Persa,P,7,4.8
+515,395,Bidu,Gato,Siamês,P,10,3.1
+516,395,Theo,Cão,Lhasa Apso,P,10,5.7
+517,396,Bolt,Cão,Labrador,G,6,33.9
+518,397,Café,Gato,SRD,P,12,3.0
+519,397,Frida,Cão,Pastor Alemão,G,3,33.8
+520,398,Kiara,Cão,Beagle,M,9,16.3
+521,399,Pretinha,Cão,Shih Tzu,P,9,4.0
+522,400,Floquinho,Cão,Pastor Alemão,G,9,20.9
+523,401,Bento,Cão,Lhasa Apso,Pequeno,11,8.1
+524,402,Paçoca,Canino,Spitz Alemão,P,5,2.9
+525,403,Billy,Cão,São Bernardo,GG,1,"50,1"
+526,404,Bento,Cão,Yorkshire,P,6,6.8
+527,405,Lua,cão,Yorkshire,P,11,9.4
+528,406,Belinha,Cão,SRD,G,-1,36.4
+529,407,Billy,Gato,SRD,P,5,3.3
+530,408,Nina,Cão,SRD,M,10,16.3
+531,409,Rex,Gato,Maine Coon,M,6,7.8
+532,409,Princesa,Gato,Siamês,P,4,3.1
+533,410,Bento,GATO,Siamês,P,8,4.7
+534,411,Floquinho,Cão,SRD,P,5,8.7
+535,412,Pipoca,Cão,Yorkshire,P,13,4.7
+536,412,Mel,GATO,SRD,P,6,4.7
+537,413,Chico,Gato,SRD,M,6,7.5
+538,414,Pretinha,Cão,Labrador,G,3,23.4
+539,415,Toby,Cão,Cocker Spaniel,M,3,17.1
+540,416,Rex,Cão,SRD,M,4,13.2
+541,417,Floquinho,Cão,Labrador,G,14,23.1
+542,417,Billy,Cão,Bulldog Francês,M,14,19.0
+543,418,Kiara,Cão,Poodle Toy,P,3,7.1
+544,419,Fred,Cão,Shih Tzu,P,5,6.5
+545,419,Rex,Cão,SRD,Pequeno,11,9.6
+546,420,Cookie,Cão,Bernese,GG,9,48.7
+547,421,Babi,Cão,Dogue Alemão,GG,13,42.0
+548,422,Simba,Cão,Labrador,G,10,24.0
+549,423,Simba,Gato,Maine Coon,P,5,4.7
+550,424,Zeca,Cão,Dogue Alemão,GG,6,57.4
+551,424,Mel,Cão,Beagle,M,8,
+552,425,Kiara,Gato,SRD,P,7,
+553,425,Pipoca,Cão,Husky Siberiano,G,7,
+554,426,Maya,Cão,Pinscher,P,1,8.7
+555,427,Maya,Cão,Husky Siberiano,G,10,32.3
+556,428,Chico,Cão,Spitz Alemão,P,7,9.2
+557,429,Bidu,Cão,Shih Tzu,P,9,5.7
+558,430,Bidu,Cão,MALTÊS,P,9,7.5
