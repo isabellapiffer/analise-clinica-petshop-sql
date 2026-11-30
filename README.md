@@ -8,8 +8,9 @@ Um pet shop de bairro tem banho e tosa e uma clínica veterinária no mesmo ende
 O banho e tosa cresceu de 2024 para 2025, e a clínica caiu. A suspeita é que muitos
 animais tomam banho toda semana e nunca entram no consultório.
 
-**Pergunta principal:** quanto a clínica deixa de ganhar com animais que já frequentam
-o banho e tosa?
+**Pergunta principal:** quanto a clínica deixa de faturar com os animais que frequentam
+o banho e tosa, mas não usam os serviços veterinários? E quais serviços esses animais
+deixam de fazer?
 
 Período analisado: 01/01/2024 a 31/12/2025.
 
@@ -28,11 +29,11 @@ Período analisado: 01/01/2024 a 31/12/2025.
 - Quantos são Avulso e quantos são Plano?
 - Qual o porte e a espécie dos animais?
 
-**Os dois juntos**
-- Quantos clientes do banho também usam a clínica?
-- Quantos clientes do banho estão sem vacina?
-- Quantos clientes do banho estão sem check-up?
-- Quanto isso vale em reais?
+**Integração entre banho e tosa e clínica**
+- Qual a proporção de animais do banho e tosa que também são atendidos na clínica?
+- Quantos animais do banho e tosa estão com a vacinação em atraso?
+- Quantos não fizeram consulta de rotina (check-up) no ano?
+- Qual a receita potencial que esses animais representam para a clínica?
 
 ## Tabelas usadas
 
@@ -43,16 +44,19 @@ Período analisado: 01/01/2024 a 31/12/2025.
 | `atendimentos_clinica` | um atendimento na clínica |
 | `servicos_clinica` | um serviço da clínica e o preço |
 
-## Tratamento dos dados (SQL)
+## Tratamento dos dados
 
-Os dados de `dados/bruto/` vieram com problemas. O que foi corrigido:
+A base original (`dados/bruto/`) tinha inconsistências de padronização, formato e
+duplicidade. Todo o tratamento foi feito em SQL:
 
-- Espécie escrita de 9 jeitos (`Cão`, `CÃO`, `Cachorro`, `Canino`...): padronizada para `Canina` e `Felina`.
-- Porte escrito por extenso (`Pequeno`, `médio`): padronizado para `P`, `M`, `G` e `GG`.
-- Modalidade em maiúsculas (`AVULSO`, `PLANO`): padronizada para `Avulso` e `Plano`.
-- 409 datas no formato `13/07/2024`: convertidas para `2024-07-13`.
-- 17 atendimentos duplicados: removidos.
-- 124 banhos sem valor: mantidos fora da soma do faturamento.
+| Problema encontrado | Tratamento |
+|---|---|
+| Espécie registrada de 9 formas (`Cão`, `CÃO`, `Cachorro`, `Canino`...) | padronizada em `Canina` e `Felina` |
+| Porte por extenso e abreviado (`Pequeno`, `P`, `médio`) | padronizado em `P`, `M`, `G` e `GG` |
+| Modalidade com variação de maiúsculas (`AVULSO`, `Avulso`) | padronizada em `Avulso` e `Plano` |
+| 409 datas no formato `dd/mm/aaaa` | convertidas para `aaaa-mm-dd` |
+| 17 atendimentos duplicados | removidos |
+| 124 banhos sem valor registrado | excluídos do cálculo de faturamento |
 
 ## Arquivos
 
