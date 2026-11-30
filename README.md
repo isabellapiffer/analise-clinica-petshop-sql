@@ -1,74 +1,64 @@
-# Análise de oportunidades perdidas: pet shop com clínica veterinária
+# Banho e tosa x clínica veterinária: onde a clínica perde clientes
 
 > Dados fictícios, gerados para estudo. Nomes de pessoas e animais são inventados.
-> Os nomes dos produtos são marcas reais do mercado pet brasileiro, mas preços e vendas são inventados.
 
-## O problema de negócio
+## O problema
 
-Um pet shop de bairro tem três frentes no mesmo endereço: **banho e tosa**, **loja/farmácia** e
-**clínica veterinária** (veterinários Bruna, Pedro e João).
+Um pet shop de bairro tem banho e tosa e uma clínica veterinária no mesmo endereço.
+O banho e tosa cresceu de 2024 para 2025, e a clínica caiu. A suspeita é que muitos
+animais tomam banho toda semana e nunca entram no consultório.
 
-O banho e tosa vai bem: atende cerca de 300 animais por mês e cresceu de 2024 para 2025.
-A clínica não acompanhou. O faturamento ficou parado e o ticket médio (valor médio gasto por cliente)
-não sobe. A dona desconfia que muitos animais passam pelo banho toda semana e nunca entram no
-consultório.
+**Pergunta principal:** quanto a clínica deixa de ganhar com animais que já frequentam
+o banho e tosa?
 
-**Pergunta principal:** quanto dinheiro a clínica está deixando de ganhar com clientes que já
-frequentam o pet shop, e o que fazer para recuperar esse valor?
+Período analisado: 01/01/2024 a 31/12/2025.
 
-## Perguntas para a análise
+## Perguntas de negócio
 
-1. Quantos animais do banho e tosa também são clientes da clínica? E de 2024 para 2025, isso mudou?
-2. Quantos animais do banho e tosa estão sem vacina registrada nos últimos 12 meses?
-3. Quantos animais do banho e tosa nunca compraram antiparasitário na loja?
-4. Quantos cães compram remédio para coceira (Apoquel, Zenrelia, Numelvi) ou shampoo dermatológico,
-   mas nunca passaram em consulta? Quantos poderiam usar Cytopoint na clínica?
-5. Quantos animais idosos de porte grande compram suplemento articular, mas não fazem Librela/Solensia?
-6. Quanto cada uma dessas oportunidades vale em reais por ano (usando os preços das tabelas)?
-7. Cães x gatos: qual espécie a clínica atende melhor?
+**Clínica**
+- Quantos clientes novos chegaram em 2025?
+- Quem veio em 2024 e não voltou em 2025?
+- Quantos atendimentos, vacinações e quanto faturamento em cada ano?
+- Quantos cães e quantos gatos são atendidos?
 
-## Período
+**Banho e tosa**
+- Quantos clientes novos chegaram em 2025?
+- Quem veio em 2024 e não voltou em 2025?
+- Quantos banhos e quanto faturamento em cada ano?
+- Quantos são Avulso e quantos são Plano?
+- Qual o porte e a espécie dos animais?
 
-De 01/01/2024 a 31/12/2025, para comparar um ano com o outro.
+**Os dois juntos**
+- Quantos clientes do banho também usam a clínica?
+- Quantos clientes do banho estão sem vacina?
+- Quantos clientes do banho estão sem check-up?
+- Quanto isso vale em reais?
 
-## Pastas
+## Tabelas usadas
 
-| Pasta | Para que serve |
+| Tabela | Uma linha é |
 |---|---|
-| `dados/bruto/` | Dados **com problemas de propósito**, para você tratar (padronizar textos, achar duplicados, valores faltando etc.). É por aqui que você começa. |
-| `dados/limpo/` | Gabarito: os mesmos dados já tratados. Use só para conferir o seu tratamento. |
-| `scripts/gerar_dados.py` | Gera as duas versões. **O final dele lista todos os problemas da versão bruta (spoiler).** |
-| `scripts/conferir_dados.py` | Confere se o gabarito está coerente. |
+| `animais` | um animal (espécie, porte, idade) |
+| `atendimentos_banho_tosa` | um banho ou tosa feito |
+| `atendimentos_clinica` | um atendimento na clínica |
+| `servicos_clinica` | um serviço da clínica e o preço |
 
-Cada pasta tem `clinica_pet.xlsx` (uma aba por tabela, para olhar no Excel) e `csv/` (um arquivo por
-tabela, para importar no MySQL; o assistente de importação do MySQL Workbench lê CSV, não lê .xlsx).
+## Tratamento dos dados (SQL)
 
-## Tabelas
+Os dados de `dados/bruto/` vieram com problemas. O que foi corrigido:
 
-| Tabela | Uma linha é | Liga com |
-|---|---|---|
-| `tutores` | um dono | |
-| `animais` | um animal | `id_tutor` |
-| `servicos_banho_tosa` | um serviço com preço por porte | |
-| `atendimentos_banho_tosa` | um banho/tosa feito | `id_animal`, `id_servico` |
-| `produtos` | um produto da loja ou da clínica | |
-| `vendas` | uma compra na loja | `id_tutor`, `id_animal` (vazios quando o cliente não é cadastrado) |
-| `itens_venda` | um produto dentro de uma compra | `id_venda`, `id_produto` |
-| `veterinarios` | um veterinário | |
-| `servicos_clinica` | um serviço da clínica com preço | |
-| `atendimentos_clinica` | um atendimento na clínica | `id_animal`, `id_veterinario`, `id_servico_clinica`, `id_produto` (vacina ou medicamento aplicado) |
+- Espécie escrita de 9 jeitos (`Cão`, `CÃO`, `Cachorro`, `Canino`...): padronizada para `Canina` e `Felina`.
+- Porte escrito por extenso (`Pequeno`, `médio`): padronizado para `P`, `M`, `G` e `GG`.
+- Modalidade em maiúsculas (`AVULSO`, `PLANO`): padronizada para `Avulso` e `Plano`.
+- 409 datas no formato `13/07/2024`: convertidas para `2024-07-13`.
+- 17 atendimentos duplicados: removidos.
+- 124 banhos sem valor: mantidos fora da soma do faturamento.
 
-Observações:
-- `modalidade` no banho e tosa: **Plano** (pacote mensal, 15% de desconto) ou **Avulso**.
-- `porte`: P, M, G, GG.
-- `area` em produtos: Dermatologia, Articular, Parasitas, Infecção, Gastrointestinal,
-  Dor e inflamação, Prevenção, Nutrição.
-- `valor_total` na clínica = preço do serviço + preço do produto aplicado (se houver).
-- Numelvi foi lançado no Brasil em 2026; aqui ele aparece em 2024 e 2025 só porque os dados são fictícios.
+## Arquivos
 
-## Como gerar de novo
-
-```
-python scripts/gerar_dados.py
-python scripts/conferir_dados.py
-```
+| Arquivo | O que tem |
+|---|---|
+| `consultas.sql` | todas as consultas, com a pergunta em comentário |
+| `dados/bruto/` | dados originais, com os problemas |
+| `dados/limpo/` | versão de referência, para conferir o tratamento |
+| `scripts/gerar_dados.py` | script que gerou os dados fictícios |
