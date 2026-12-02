@@ -1,74 +1,131 @@
-# Análise de oportunidades perdidas: pet shop com clínica veterinária
+# Análise de oportunidades: banho e tosa x clínica veterinária
 
-> Dados fictícios, gerados para estudo. Nomes de pessoas e animais são inventados.
-> Os nomes dos produtos são marcas reais do mercado pet brasileiro, mas preços e vendas são inventados.
+> Dados fictícios, gerados por script para estudo.
+
+## Resumo
+
+A **Vila Pet** é um pet shop de bairro com banho e tosa e clínica veterinária integrados no mesmo endereço.
+Funciona há cerca de 4 anos, mas só passou a registrar os atendimentos de forma organizada há 2 anos, o que
+permite comparar 2024 com 2025.
+
+Nesse período, o banho e tosa cresceu em atendimentos e em faturamento, mas a clínica não acompanhou esse
+crescimento: seu faturamento recuou 6,7%. Dos **446 animais** atendidos no banho e tosa, apenas **111** (25%)
+também passaram pela clínica.
+
+Se os animais do banho e tosa que nunca tomaram a vacina antirrábica na clínica fizessem essa vacina, e os
+que nunca passaram por consulta fizessem uma consulta, a clínica teria **R$ 84.660** a mais de faturamento,
+só com quem já é cliente do pet shop.
 
 ## O problema de negócio
 
-Um pet shop de bairro tem três frentes no mesmo endereço: **banho e tosa**, **loja/farmácia** e
-**clínica veterinária** (veterinários Bruna, Pedro e João).
+O banho e tosa atende cerca de 300 animais por mês. A clínica (veterinários Bruna, Pedro e João) não
+acompanhou esse crescimento. A dona desconfia que muitos animais passam pelo banho toda semana e nunca
+entram no consultório.
 
-O banho e tosa vai bem: atende cerca de 300 animais por mês e cresceu de 2024 para 2025.
-A clínica não acompanhou. O faturamento ficou parado e o ticket médio (valor médio gasto por cliente)
-não sobe. A dona desconfia que muitos animais passam pelo banho toda semana e nunca entram no
-consultório.
+**Pergunta principal:** quanto a clínica veterinária deixa de faturar com quem já é cliente do banho e
+tosa, e o que fazer para trazer esses clientes para a clínica?
 
-**Pergunta principal:** quanto dinheiro a clínica está deixando de ganhar com clientes que já
-frequentam o pet shop, e o que fazer para recuperar esse valor?
+Período analisado: 01/01/2024 a 31/12/2025.
 
-## Perguntas para a análise
+## O que eu fiz
 
-1. Quantos animais do banho e tosa também são clientes da clínica? E de 2024 para 2025, isso mudou?
-2. Quantos animais do banho e tosa estão sem vacina registrada nos últimos 12 meses?
-3. Quantos animais do banho e tosa nunca compraram antiparasitário na loja?
-4. Quantos cães compram remédio para coceira (Apoquel, Zenrelia, Numelvi) ou shampoo dermatológico,
-   mas nunca passaram em consulta? Quantos poderiam usar Cytopoint na clínica?
-5. Quantos animais idosos de porte grande compram suplemento articular, mas não fazem Librela/Solensia?
-6. Quanto cada uma dessas oportunidades vale em reais por ano (usando os preços das tabelas)?
-7. Cães x gatos: qual espécie a clínica atende melhor?
+1. **Carreguei os dados no MySQL** com o script [`scripts/importar_mysql.sql`](scripts/importar_mysql.sql).
+2. **Tratei os dados brutos**, que vieram com alguns problemas:
+   - padronização de textos (modalidade, espécie e porte escritos de formas diferentes);
+   - correção de nomes de tutores (espaços sobrando, letras maiúsculas e minúsculas);
+   - padronização de datas para o formato ano-mês-dia;
+   - remoção de atendimentos duplicados;
+   - identificação de atendimentos sem valor.
+3. **Respondi às perguntas de negócio** com `JOIN`, `LEFT JOIN`, `GROUP BY`, `HAVING`, `COUNT(DISTINCT)`
+   e funções de data.
 
-## Período
+Todas as consultas estão em [`consultas.sql`](consultas.sql), com a pergunta em cima de cada uma.
 
-De 01/01/2024 a 31/12/2025, para comparar um ano com o outro.
+## Resultados
 
-## Pastas
+### A clínica não acompanhou o crescimento do banho e tosa
 
-| Pasta | Para que serve |
+| | 2024 | 2025 | Variação |
+|---|---|---|---|
+| Banhos realizados | 5.809 | 6.616 | +13,9% |
+| Animais atendidos no banho e tosa | 385 | 422 | +9,6% |
+| Faturamento do banho e tosa* | R$ 464.134 | R$ 527.467 | +13,6% |
+| Atendimentos na clínica | 922 | 867 | −6,0% |
+| Animais atendidos na clínica | 161 | 139 | −13,7% |
+| Faturamento da clínica | R$ 155.840 | R$ 145.370 | −6,7% |
+| Vacinações | 287 | 264 | −8,0% |
+
+\* 124 banhos vieram sem valor (64 em 2024 e 60 em 2025) e ficaram fora da soma. O faturamento real é um pouco maior.
+
+Em 2025, 61 animais fizeram banho pela primeira vez, mas só 14 foram à clínica pela primeira vez.
+E 36 animais atendidos na clínica em 2024 não voltaram em 2025.
+
+### Quem está no banho e tosa não chega na clínica
+
+| Animais do banho e tosa (446) | Quantidade | % |
+|---|---|---|
+| Também foram atendidos na clínica | 111 | 25% |
+| Nunca tomaram a vacina antirrábica na clínica | 361 | 81% |
+| Nunca passaram por uma consulta | 350 | 78% |
+
+### Quanto isso vale
+
+| Oportunidade | Conta | Valor |
+|---|---|---|
+| Vacina antirrábica | 361 animais × R$ 60 | R$ 21.660 |
+| Consulta | 350 animais × R$ 180 | R$ 63.000 |
+| **Total** | | **R$ 84.660** |
+
+Na vacinação, foi somado somente o valor da vacina antirrábica (R$ 60), por ser a única vacina obrigatória em
+todo o território brasileiro. As outras vacinas, como a polivalente, também são importantes para a saúde do
+animal, e incluí-las aumentaria esse valor.
+
+### Cães e gatos
+
+O banho e tosa atende 402 cães e 44 gatos. A clínica atende 119 cães e 56 gatos. Gatos são 10% dos
+animais do banho, mas 32% dos animais da clínica.
+
+## Recomendações
+
+1. **Lembrete de vacina no banho e tosa.** Na hora de agendar ou entregar o animal, a equipe confere se a
+   vacina está em dia e lembra o tutor de que há veterinários no mesmo local para atender.
+2. **Avaliações sem custo a partir do banho e tosa.** A equipe do banho já olha o animal de perto. Quando
+   o animal não é castrado, oferecer uma avaliação de castração. Quando há tártaro, oferecer uma avaliação
+   de profilaxia dentária. As duas avaliações sem custo levam o tutor até o consultório.
+3. **Consulta a cada 6 meses para animais idosos.** Dos animais com 8 anos ou mais atendidos no banho e tosa,
+   105 nunca passaram por uma consulta.
+4. **Analisar o feedback dos clientes da clínica.** Monitorar os comentários no Google e enviar uma mensagem
+   de pós-venda após cada atendimento, para identificar problemas e pontos de melhoria e também reconhecer o
+   que os clientes elogiam.
+5. **Padronizar o atendimento de toda a equipe.** Definir um padrão de atendimento e realizar treinamentos com
+   todos da equipe. Para o banho e tosa, os veterinários orientam banhistas e tosadores sobre sinais que não são
+   normais (aumento de volume, língua arroxeada, dor ao manipular as patas, entre outros), para que o tutor seja
+   avisado e uma consulta seja sugerida.
+6. **Indicação do banho e tosa pela clínica.** Assim como o banho e tosa lembra o tutor da clínica, a clínica
+   lembra o tutor do banho e tosa. Os veterinários indicam o banho medicamentoso para animais com alterações
+   dermatológicas. Para tutores de gatos, a clínica informa que o serviço existe, caso o animal precise.
+
+## Estrutura do projeto
+
+| Arquivo / pasta | Para que serve |
 |---|---|
-| `dados/bruto/` | Dados **com problemas de propósito**, para você tratar (padronizar textos, achar duplicados, valores faltando etc.). É por aqui que você começa. |
-| `dados/limpo/` | Gabarito: os mesmos dados já tratados. Use só para conferir o seu tratamento. |
-| `scripts/gerar_dados.py` | Gera as duas versões. **O final dele lista todos os problemas da versão bruta (spoiler).** |
-| `scripts/conferir_dados.py` | Confere se o gabarito está coerente. |
+| `consultas.sql` | Consultas do tratamento dos dados e das perguntas de negócio. |
+| `scripts/importar_mysql.sql` | Cria o banco `clinica_pet` no MySQL com os dados brutos. |
+| `dados/bruto/` | Dados originais, ponto de partida do tratamento. |
+| `dados/limpo/` | Gabarito com os dados já tratados, usado para conferir o tratamento. |
 
-Cada pasta tem `clinica_pet.xlsx` (uma aba por tabela, para olhar no Excel) e `csv/` (um arquivo por
-tabela, para importar no MySQL; o assistente de importação do MySQL Workbench lê CSV, não lê .xlsx).
-
-## Tabelas
+## Tabelas usadas
 
 | Tabela | Uma linha é | Liga com |
 |---|---|---|
 | `tutores` | um dono | |
 | `animais` | um animal | `id_tutor` |
 | `servicos_banho_tosa` | um serviço com preço por porte | |
-| `atendimentos_banho_tosa` | um banho/tosa feito | `id_animal`, `id_servico` |
-| `produtos` | um produto da loja ou da clínica | |
-| `vendas` | uma compra na loja | `id_tutor`, `id_animal` (vazios quando o cliente não é cadastrado) |
-| `itens_venda` | um produto dentro de uma compra | `id_venda`, `id_produto` |
+| `atendimentos_banho_tosa` | um banho ou tosa realizado | `id_animal`, `id_servico` |
 | `veterinarios` | um veterinário | |
 | `servicos_clinica` | um serviço da clínica com preço | |
-| `atendimentos_clinica` | um atendimento na clínica | `id_animal`, `id_veterinario`, `id_servico_clinica`, `id_produto` (vacina ou medicamento aplicado) |
+| `atendimentos_clinica` | um atendimento na clínica | `id_animal`, `id_veterinario`, `id_servico_clinica` |
 
-Observações:
-- `modalidade` no banho e tosa: **Plano** (pacote mensal, 15% de desconto) ou **Avulso**.
-- `porte`: P, M, G, GG.
-- `area` em produtos: Dermatologia, Articular, Parasitas, Infecção, Gastrointestinal,
-  Dor e inflamação, Prevenção, Nutrição.
-- `valor_total` na clínica = preço do serviço + preço do produto aplicado (se houver).
-- Numelvi foi lançado no Brasil em 2026; aqui ele aparece em 2024 e 2025 só porque os dados são fictícios.
+## Ferramentas
 
-## Como gerar de novo
-
-```
-python scripts/gerar_dados.py
-python scripts/conferir_dados.py
-```
+MySQL 8 e MySQL Workbench.

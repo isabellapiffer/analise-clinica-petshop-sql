@@ -1,8 +1,13 @@
 id_servico_clinica,servico,preco
 1,Consulta,180
 2,Retorno,80
-3,Vacinação,40
+3,Vacina antirrábica,60
 4,Aplicação de medicamento,40
 5,Exame de sangue,120
 6,Exame de pele (citologia),90
 7,Cirurgia de castração,950
+8,Vacina polivalente cão (V10),100
+9,Vacina gripe canina,120
+10,Vacina gato V4,90
+11,Vacina gato V5,150
+12,Vacina FeLV,60

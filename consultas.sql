@@ -1,14 +1,8 @@
 -- Consultas sobre os dados do pet shop com clínica veterinária
--- Dados: dados/limpo/csv/
 
 -- =====================================================
 -- CADASTRO
 -- =====================================================
-
--- 2. Quais produtos precisam de receita?
-SELECT produtos.nome, produtos.precisa_receita
-FROM produtos
-WHERE precisa_receita = 'Sim';
 
 -- 3. Quantos animais são cães e quantos são gatos?
 SELECT animais.especie, COUNT(*)
@@ -46,6 +40,12 @@ JOIN atendimentos_banho_tosa ON animais.id_animal = atendimentos_banho_tosa.id_a
 GROUP BY animais.id_animal, animais.nome
 ORDER BY COUNT(*) DESC
 LIMIT 10;
+
+-- 25. Quais animais nunca fizeram banho e tosa? Mostre o nome deles.
+SELECT animais.nome
+FROM animais
+LEFT JOIN atendimentos_banho_tosa ON animais.id_animal = atendimentos_banho_tosa.id_animal
+WHERE atendimentos_banho_tosa.id_servico IS NULL;
 
 -- =====================================================
 -- CLÍNICA
@@ -93,20 +93,12 @@ SELECT animais.especie, COUNT(*)
 FROM animais
 GROUP BY animais.especie;
 
--- 14. Padronize a coluna especie nas tabelas animais e produtos: Canina e Felina.
+-- 14. Padronize a coluna especie na tabela animais: Canina e Felina.
 UPDATE animais
 SET especie = 'Canina'
 WHERE especie = 'Cão' OR especie = 'CÃO' OR especie = 'cão' OR especie = 'Cachorro' OR especie = 'Canino';
 
 UPDATE animais
-SET especie = 'Felina'
-WHERE especie = 'Gato' OR especie = 'gato' OR especie = 'GATO' OR especie = 'felino' OR especie = 'Felino';
-
-UPDATE produtos
-SET especie = 'Canina'
-WHERE especie = 'Cão' OR especie = 'CÃO' OR especie = 'cão' OR especie = 'Cachorro' OR especie = 'Canino';
-
-UPDATE produtos
 SET especie = 'Felina'
 WHERE especie = 'Gato' OR especie = 'gato' OR especie = 'GATO' OR especie = 'felino' OR especie = 'Felino';
 
@@ -136,25 +128,6 @@ WHERE porte = 'gg' OR porte = 'Gigante' OR porte = 'gigante';
 SELECT COUNT(*)
 FROM atendimentos_banho_tosa
 WHERE valor IS NULL;
-
--- 18. Na tabela de itens de venda, algumas linhas estão com o valor_unitario negativo, o que não faz sentido para um preço. Quantas são?
-SELECT COUNT(*)
-FROM itens_venda
-WHERE valor_unitario < 0;
-
--- 19. Corrija os valores negativos da coluna valor_unitario: os 35 preços estão certos, só vieram com o sinal de menos. Faça cada um deles virar positivo.
-UPDATE itens_venda
-SET valor_unitario = valor_unitario * -1
-WHERE valor_unitario < 0;
-
--- 20. Na tabela de itens de venda, algumas linhas estão com a quantidade igual a 0. Não faz sentido vender zero unidades de um produto. Quantas são?
-SELECT COUNT(*)
-FROM itens_venda
-WHERE quantidade = 0;
-
--- 21. Não dá para saber qual era a quantidade certa nessas 35 linhas. Apague da tabela os itens de venda com quantidade igual a 0.
-DELETE FROM itens_venda
-WHERE quantidade = 0;
 
 -- 22. Investigue a tabela de tutores e encontre os problemas dos dados. Para cada problema, escreva a consulta que mostra ele.
 -- Problema: bairros escritos de jeitos diferentes
@@ -252,22 +225,6 @@ SET nome = 'Renato Almeida'
 WHERE nome = 'RENATO ALMEIDA';
 
 -- =====================================================
--- LEFT JOIN
--- =====================================================
-
--- 24. Quais produtos nunca foram vendidos na loja?
-SELECT produtos.id_produto
-FROM produtos
-LEFT JOIN itens_venda ON produtos.id_produto = itens_venda.id_produto
-WHERE itens_venda.quantidade IS NULL;
-
--- 25. Quais animais nunca fizeram banho e tosa? Mostre o nome deles.
-SELECT animais.nome
-FROM animais
-LEFT JOIN atendimentos_banho_tosa ON animais.id_animal = atendimentos_banho_tosa.id_animal
-WHERE atendimentos_banho_tosa.id_servico IS NULL;
-
--- =====================================================
 -- TRATAMENTO: ATENDIMENTOS (banho e tosa e clínica)
 -- =====================================================
 
@@ -324,7 +281,7 @@ GROUP BY YEAR(atendimentos_banho_tosa.data);
 -- 30 (C4). Quantas vacinações a clínica fez em 2024 e quantas em 2025?
 SELECT YEAR(atendimentos_clinica.data), COUNT(*)
 FROM atendimentos_clinica
-WHERE id_servico_clinica = 3
+WHERE id_servico_clinica IN (3, 8, 9, 10, 11, 12)
 GROUP BY YEAR(atendimentos_clinica.data);
 
 -- 31 (C6). Quanto a clínica faturou em 2024 e quanto em 2025?
@@ -332,7 +289,7 @@ SELECT YEAR(atendimentos_clinica.data), SUM(atendimentos_clinica.valor_total)
 FROM atendimentos_clinica
 GROUP BY YEAR(atendimentos_clinica.data);
 
--- 32 (B6). Quanto o banho e tosa faturou em 2024 e quanto em 2025? (os 124 banhos com valor vazio ficam de fora: o SUM ignora NULL)
+-- 32 (B6). Quanto o banho e tosa faturou em 2024 e quanto em 2025?
 SELECT YEAR(atendimentos_banho_tosa.data), SUM(atendimentos_banho_tosa.valor)
 FROM atendimentos_banho_tosa
 GROUP BY YEAR(atendimentos_banho_tosa.data);
@@ -379,3 +336,47 @@ FROM atendimentos_clinica
 GROUP BY atendimentos_clinica.id_animal
 HAVING MAX(atendimentos_clinica.data) <= '2024-12-31'
    AND MIN(atendimentos_clinica.data) >= '2024-01-01';
+
+-- 40 (B2). Quais animais fizeram banho e tosa em 2024 e não voltaram em 2025? Mostre o id_animal e a data do último banho.
+SELECT bt.id_animal, MAX(bt.data)
+FROM atendimentos_banho_tosa AS bt
+GROUP BY bt.id_animal
+HAVING MAX(bt.data) <= '2024-12-31'
+   AND MIN(bt.data) >= '2024-01-01';
+
+-- 41 (D1). Quantos animais diferentes fizeram banho e tosa e também foram atendidos na clínica?
+SELECT COUNT(DISTINCT atendimentos_clinica.id_animal)
+FROM atendimentos_banho_tosa
+JOIN atendimentos_clinica ON atendimentos_banho_tosa.id_animal = atendimentos_clinica.id_animal;
+
+-- 42 (D2). Quantos animais diferentes fizeram banho e tosa, mas nunca tomaram a vacina antirrábica na clínica? (antirrábica = serviço 3)
+SELECT COUNT(DISTINCT atendimentos_banho_tosa.id_animal)
+FROM atendimentos_banho_tosa
+LEFT JOIN atendimentos_clinica ON atendimentos_banho_tosa.id_animal = atendimentos_clinica.id_animal
+   AND atendimentos_clinica.id_servico_clinica = 3
+WHERE atendimentos_clinica.id_animal IS NULL;
+
+-- 43 (D3). Quantos animais diferentes fizeram banho e tosa, mas nunca passaram por uma consulta na clínica? (consulta = serviço 1)
+SELECT COUNT(DISTINCT atendimentos_banho_tosa.id_animal)
+FROM atendimentos_banho_tosa
+LEFT JOIN atendimentos_clinica ON atendimentos_banho_tosa.id_animal = atendimentos_clinica.id_animal
+   AND atendimentos_clinica.id_servico_clinica = 1
+WHERE atendimentos_clinica.id_servico_clinica IS NULL;
+
+-- 44 (D4). Quanto a clínica ganharia se cada animal do banho sem vacina antirrábica (361) tomasse a vacina e cada um sem consulta (350) fizesse uma consulta? Use os preços da tabela servicos_clinica.
+SELECT 361 * servicos_clinica.preco
+FROM servicos_clinica
+WHERE servicos_clinica.id_servico_clinica = 3;
+
+SELECT 350 * servicos_clinica.preco
+FROM servicos_clinica
+WHERE servicos_clinica.id_servico_clinica = 1;
+
+-- 45 (D5). Quantos animais com 8 anos ou mais fizeram banho e tosa, mas nunca passaram por uma consulta na clínica?
+SELECT COUNT(DISTINCT atendimentos_banho_tosa.id_animal)
+FROM animais
+JOIN atendimentos_banho_tosa ON atendimentos_banho_tosa.id_animal = animais.id_animal
+LEFT JOIN atendimentos_clinica ON atendimentos_clinica.id_animal = animais.id_animal
+   AND atendimentos_clinica.id_servico_clinica = 1
+WHERE animais.idade_anos >= 8
+  AND atendimentos_clinica.id_animal IS NULL;
