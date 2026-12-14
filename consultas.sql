@@ -154,6 +154,17 @@ UPDATE tutores
 SET nome = 'Renato Almeida'
 WHERE nome = 'RENATO ALMEIDA';
 
+-- Problema: tutores cadastrados duas vezes (linhas idênticas, com o mesmo id_tutor)
+SELECT id_tutor, COUNT(*)
+FROM tutores
+GROUP BY id_tutor
+HAVING COUNT(*) > 1;
+
+-- Correção: deixar uma cópia de cada tutor
+CREATE TABLE tutores_sem_repeticao AS SELECT DISTINCT * FROM tutores;
+DROP TABLE tutores;
+ALTER TABLE tutores_sem_repeticao RENAME TO tutores;
+
 -- =====================================================
 -- TRATAMENTO: ATENDIMENTOS (banho e tosa e clínica)
 -- =====================================================
