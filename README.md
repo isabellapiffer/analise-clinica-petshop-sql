@@ -9,11 +9,11 @@ Funciona há cerca de 4 anos, mas só passou a registrar os atendimentos de form
 permite comparar 2024 com 2025.
 
 Nesse período, o banho e tosa cresceu em atendimentos e em faturamento, mas a clínica não acompanhou esse
-crescimento: seu faturamento recuou 6,7%. Dos **446 animais** atendidos no banho e tosa, apenas **111** (25%)
-também passaram pela clínica.
+crescimento: seu faturamento recuou 6,7%. Dos **422 animais** que tomaram banho em 2025, só **103** (24%)
+já passaram pela clínica.
 
 Se os animais do banho e tosa que nunca tomaram a vacina antirrábica na clínica fizessem essa vacina, e os
-que nunca passaram por consulta fizessem uma consulta, a clínica teria **R$ 84.660** a mais de faturamento,
+que nunca passaram por consulta fizessem uma consulta, a clínica teria **R$ 80.460** a mais de faturamento,
 só com quem já é cliente do pet shop.
 
 ## O problema de negócio
@@ -62,19 +62,19 @@ E 36 animais atendidos na clínica em 2024 não voltaram em 2025.
 
 ### Quem está no banho e tosa não chega na clínica
 
-| Animais do banho e tosa (446) | Quantidade | % |
+| Animais do banho e tosa em 2025 (422) | Quantidade | % |
 |---|---|---|
-| Também foram atendidos na clínica | 111 | 25% |
-| Nunca tomaram a vacina antirrábica na clínica | 361 | 81% |
-| Nunca passaram por uma consulta | 350 | 78% |
+| Também foram atendidos na clínica | 103 | 24% |
+| Nunca tomaram a vacina antirrábica na clínica | 339 | 80% |
+| Nunca passaram por uma consulta | 334 | 79% |
 
 ### Quanto isso vale
 
 | Oportunidade | Conta | Valor |
 |---|---|---|
-| Vacina antirrábica | 361 animais × R$ 60 | R$ 21.660 |
-| Consulta | 350 animais × R$ 180 | R$ 63.000 |
-| **Total** | | **R$ 84.660** |
+| Vacina antirrábica | 339 animais × R$ 60 | R$ 20.340 |
+| Consulta | 334 animais × R$ 180 | R$ 60.120 |
+| **Total** | | **R$ 80.460** |
 
 Na vacinação, foi somado somente o valor da vacina antirrábica (R$ 60), por ser a única vacina obrigatória em
 todo o território brasileiro. As outras vacinas, como a polivalente, também são importantes para a saúde do
@@ -82,7 +82,7 @@ animal, e incluí-las aumentaria esse valor.
 
 ### Cães e gatos
 
-O banho e tosa atende 402 cães e 44 gatos. A clínica atende 119 cães e 56 gatos. Gatos são 10% dos
+Em 2024 e 2025, o banho e tosa atendeu 402 cães e 44 gatos. A clínica atendeu 119 cães e 56 gatos. Gatos são 10% dos
 animais do banho, mas 32% dos animais da clínica.
 
 ## Recomendações
@@ -92,8 +92,8 @@ animais do banho, mas 32% dos animais da clínica.
 2. **Avaliações sem custo a partir do banho e tosa.** A equipe do banho já olha o animal de perto. Quando
    o animal não é castrado, oferecer uma avaliação de castração. Quando há tártaro, oferecer uma avaliação
    de profilaxia dentária. As duas avaliações sem custo levam o tutor até o consultório.
-3. **Consulta a cada 6 meses para animais idosos.** Dos animais com 8 anos ou mais atendidos no banho e tosa,
-   105 nunca passaram por uma consulta.
+3. **Consulta a cada 6 meses para animais idosos.** Dos animais com 8 anos ou mais que tomaram banho em 2025,
+   99 nunca passaram por uma consulta.
 4. **Analisar o feedback dos clientes da clínica.** Monitorar os comentários no Google e enviar uma mensagem
    de pós-venda após cada atendimento, para identificar problemas e pontos de melhoria e também reconhecer o
    que os clientes elogiam.
