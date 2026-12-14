@@ -1,76 +1,6 @@
 -- Consultas sobre os dados do pet shop com clínica veterinária
 
 -- =====================================================
--- CADASTRO
--- =====================================================
-
--- 3. Quantos animais são cães e quantos são gatos?
-SELECT animais.especie, COUNT(*)
-FROM animais
-GROUP BY especie;
-
--- 4. Quantos tutores moram em cada bairro?
-SELECT tutores.bairro, COUNT(*)
-FROM tutores
-GROUP BY bairro;
-
--- 5. Liste cada animal com o nome do tutor.
-SELECT animais.nome AS animal, tutores.nome AS tutor
-FROM tutores
-JOIN animais ON tutores.id_tutor = animais.id_tutor;
-
--- =====================================================
--- BANHO E TOSA
--- =====================================================
-
--- 1. Quais são os serviços de banho e tosa e o preço de cada um, do mais caro para o mais barato?
-SELECT servicos_banho_tosa.servico, servicos_banho_tosa.preco
-FROM servicos_banho_tosa
-ORDER BY preco DESC;
-
--- 8. Quanto o banho e tosa faturou em cada modalidade (Plano ou Avulso)?
-SELECT atendimentos_banho_tosa.modalidade, SUM(atendimentos_banho_tosa.valor)
-FROM atendimentos_banho_tosa
-GROUP BY atendimentos_banho_tosa.modalidade;
-
--- 10. Quais são os 10 animais que mais vieram ao banho e tosa?
-SELECT animais.id_animal, animais.nome, COUNT(*)
-FROM animais
-JOIN atendimentos_banho_tosa ON animais.id_animal = atendimentos_banho_tosa.id_animal
-GROUP BY animais.id_animal, animais.nome
-ORDER BY COUNT(*) DESC
-LIMIT 10;
-
--- 25. Quais animais nunca fizeram banho e tosa? Mostre o nome deles.
-SELECT animais.nome
-FROM animais
-LEFT JOIN atendimentos_banho_tosa ON animais.id_animal = atendimentos_banho_tosa.id_animal
-WHERE atendimentos_banho_tosa.id_servico IS NULL;
-
--- =====================================================
--- CLÍNICA
--- =====================================================
-
--- 6. Quantos atendimentos cada veterinário fez?
-SELECT veterinarios.nome, COUNT(*)
-FROM atendimentos_clinica
-JOIN veterinarios ON atendimentos_clinica.id_veterinario = veterinarios.id_veterinario
-GROUP BY veterinarios.nome;
-
--- 7. Quanto cada veterinário faturou no total?
-SELECT veterinarios.nome, SUM(atendimentos_clinica.valor_total)
-FROM veterinarios
-JOIN atendimentos_clinica ON veterinarios.id_veterinario = atendimentos_clinica.id_veterinario
-GROUP BY veterinarios.nome;
-
--- 9. Qual serviço da clínica é o mais feito?
-SELECT servicos_clinica.servico, COUNT(*)
-FROM servicos_clinica
-JOIN atendimentos_clinica ON servicos_clinica.id_servico_clinica = atendimentos_clinica.id_servico_clinica
-GROUP BY servicos_clinica.servico
-ORDER BY COUNT(*) DESC;
-
--- =====================================================
 -- TRATAMENTO DOS DADOS (dados/bruto/csv/)
 -- =====================================================
 
@@ -263,6 +193,76 @@ HAVING COUNT(*) > 1;
 CREATE TABLE atendimentos_sem_repeticao AS SELECT DISTINCT * FROM atendimentos_clinica;
 DROP TABLE atendimentos_clinica;
 ALTER TABLE atendimentos_sem_repeticao RENAME TO atendimentos_clinica;
+
+-- =====================================================
+-- CADASTRO
+-- =====================================================
+
+-- 3. Quantos animais são cães e quantos são gatos?
+SELECT animais.especie, COUNT(*)
+FROM animais
+GROUP BY especie;
+
+-- 4. Quantos tutores moram em cada bairro?
+SELECT tutores.bairro, COUNT(*)
+FROM tutores
+GROUP BY bairro;
+
+-- 5. Liste cada animal com o nome do tutor.
+SELECT animais.nome AS animal, tutores.nome AS tutor
+FROM tutores
+JOIN animais ON tutores.id_tutor = animais.id_tutor;
+
+-- =====================================================
+-- BANHO E TOSA
+-- =====================================================
+
+-- 1. Quais são os serviços de banho e tosa e o preço de cada um, do mais caro para o mais barato?
+SELECT servicos_banho_tosa.servico, servicos_banho_tosa.preco
+FROM servicos_banho_tosa
+ORDER BY preco DESC;
+
+-- 8. Quanto o banho e tosa faturou em cada modalidade (Plano ou Avulso)?
+SELECT atendimentos_banho_tosa.modalidade, SUM(atendimentos_banho_tosa.valor)
+FROM atendimentos_banho_tosa
+GROUP BY atendimentos_banho_tosa.modalidade;
+
+-- 10. Quais são os 10 animais que mais vieram ao banho e tosa?
+SELECT animais.id_animal, animais.nome, COUNT(*)
+FROM animais
+JOIN atendimentos_banho_tosa ON animais.id_animal = atendimentos_banho_tosa.id_animal
+GROUP BY animais.id_animal, animais.nome
+ORDER BY COUNT(*) DESC
+LIMIT 10;
+
+-- 25. Quais animais nunca fizeram banho e tosa? Mostre o nome deles.
+SELECT animais.nome
+FROM animais
+LEFT JOIN atendimentos_banho_tosa ON animais.id_animal = atendimentos_banho_tosa.id_animal
+WHERE atendimentos_banho_tosa.id_servico IS NULL;
+
+-- =====================================================
+-- CLÍNICA
+-- =====================================================
+
+-- 6. Quantos atendimentos cada veterinário fez?
+SELECT veterinarios.nome, COUNT(*)
+FROM atendimentos_clinica
+JOIN veterinarios ON atendimentos_clinica.id_veterinario = veterinarios.id_veterinario
+GROUP BY veterinarios.nome;
+
+-- 7. Quanto cada veterinário faturou no total?
+SELECT veterinarios.nome, SUM(atendimentos_clinica.valor_total)
+FROM veterinarios
+JOIN atendimentos_clinica ON veterinarios.id_veterinario = atendimentos_clinica.id_veterinario
+GROUP BY veterinarios.nome;
+
+-- 9. Qual serviço da clínica é o mais feito?
+SELECT servicos_clinica.servico, COUNT(*)
+FROM servicos_clinica
+JOIN atendimentos_clinica ON servicos_clinica.id_servico_clinica = atendimentos_clinica.id_servico_clinica
+GROUP BY servicos_clinica.servico
+ORDER BY COUNT(*) DESC;
 
 -- =====================================================
 -- PERGUNTAS DE NEGÓCIO
