@@ -12,9 +12,8 @@ Nesse período, o banho e tosa cresceu em atendimentos e em faturamento, mas a c
 crescimento: seu faturamento recuou 6,7%. Dos **422 animais** que tomaram banho em 2025, só **87** (21%)
 passaram pela clínica no mesmo ano. Em 2024 eram 102 de 385 (26%).
 
-Se os animais do banho e tosa que não tomaram a vacina antirrábica na clínica em 2025 fizessem essa vacina, e os
-que não passaram por consulta em 2025 fizessem uma consulta, a clínica teria **R$ 83.880** a mais de faturamento,
-só com quem já é cliente do pet shop.
+Se os **335** animais do banho e tosa que não foram à clínica em 2025 fizessem uma consulta e tomassem a vacina
+antirrábica, a clínica teria **R$ 80.400** a mais de faturamento, só com quem já é cliente do pet shop.
 
 ## O problema de negócio
 
@@ -68,18 +67,13 @@ E 36 animais atendidos na clínica em 2024 não voltaram em 2025.
 | Passaram pela clínica no mesmo ano | 102 (26%) | 87 (21%) |
 | Não passaram pela clínica no mesmo ano | 283 (74%) | 335 (79%) |
 
-| Em 2025 (422 animais) | Quantidade | % |
-|---|---|---|
-| Não tomaram a vacina antirrábica na clínica em 2025 | 351 | 83% |
-| Não passaram por uma consulta em 2025 | 349 | 83% |
-
 ### Quanto isso vale
 
 | Oportunidade | Conta | Valor |
 |---|---|---|
-| Vacina antirrábica | 351 animais × R$ 60 | R$ 21.060 |
-| Consulta | 349 animais × R$ 180 | R$ 62.820 |
-| **Total** | | **R$ 83.880** |
+| Vacina antirrábica | 335 animais × R$ 60 | R$ 20.100 |
+| Consulta | 335 animais × R$ 180 | R$ 60.300 |
+| **Total** | | **R$ 80.400** |
 
 Na vacinação, foi somado somente o valor da vacina antirrábica (R$ 60), por ser a única vacina obrigatória em
 todo o território brasileiro. As outras vacinas, como a polivalente, também são importantes para a saúde do

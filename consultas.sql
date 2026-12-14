@@ -385,12 +385,12 @@ LEFT JOIN atendimentos_clinica ON atendimentos_banho_tosa.id_animal = atendiment
 WHERE atendimentos_clinica.id_servico_clinica IS NULL
   AND YEAR(atendimentos_banho_tosa.data) = 2025;
 
--- 44 (D4). Quanto a clínica ganharia se cada animal do banho sem vacina antirrábica (351) tomasse a vacina e cada um sem consulta (349) fizesse uma consulta? Use os preços da tabela servicos_clinica.
-SELECT 351 * servicos_clinica.preco
+-- 44 (D4). Quanto a clínica ganharia se cada animal do banho que não foi à clínica em 2025 (422 - 87 = 335) fizesse uma consulta e tomasse a vacina antirrábica? Use os preços da tabela servicos_clinica.
+SELECT 335 * servicos_clinica.preco
 FROM servicos_clinica
 WHERE servicos_clinica.id_servico_clinica = 3;
 
-SELECT 349 * servicos_clinica.preco
+SELECT 335 * servicos_clinica.preco
 FROM servicos_clinica
 WHERE servicos_clinica.id_servico_clinica = 1;
 
