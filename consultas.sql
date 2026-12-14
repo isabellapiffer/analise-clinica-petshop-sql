@@ -349,34 +349,37 @@ SELECT COUNT(DISTINCT id_animal)
 FROM atendimentos_banho_tosa
 WHERE YEAR(data) = 2025;
 
--- 41 (D1). Quantos animais diferentes fizeram banho e tosa em 2025 e também foram atendidos na clínica?
-SELECT COUNT(DISTINCT atendimentos_clinica.id_animal)
+-- 41 (D1). Em cada ano, quantos animais diferentes fizeram banho e tosa e também foram atendidos na clínica no mesmo ano?
+SELECT YEAR(atendimentos_banho_tosa.data), COUNT(DISTINCT atendimentos_clinica.id_animal)
 FROM atendimentos_banho_tosa
 JOIN atendimentos_clinica ON atendimentos_banho_tosa.id_animal = atendimentos_clinica.id_animal
-WHERE YEAR(atendimentos_banho_tosa.data) = 2025;
+WHERE YEAR(atendimentos_banho_tosa.data) = YEAR(atendimentos_clinica.data)
+GROUP BY YEAR(atendimentos_banho_tosa.data);
 
--- 42 (D2). Quantos animais diferentes fizeram banho e tosa em 2025, mas nunca tomaram a vacina antirrábica na clínica? (antirrábica = serviço 3)
+-- 42 (D2). Quantos animais diferentes fizeram banho e tosa em 2025, mas não tomaram a vacina antirrábica na clínica em 2025? (antirrábica = serviço 3)
 SELECT COUNT(DISTINCT atendimentos_banho_tosa.id_animal)
 FROM atendimentos_banho_tosa
 LEFT JOIN atendimentos_clinica ON atendimentos_banho_tosa.id_animal = atendimentos_clinica.id_animal
    AND atendimentos_clinica.id_servico_clinica = 3
+   AND YEAR(atendimentos_clinica.data) = 2025
 WHERE atendimentos_clinica.id_animal IS NULL
   AND YEAR(atendimentos_banho_tosa.data) = 2025;
 
--- 43 (D3). Quantos animais diferentes fizeram banho e tosa em 2025, mas nunca passaram por uma consulta na clínica? (consulta = serviço 1)
+-- 43 (D3). Quantos animais diferentes fizeram banho e tosa em 2025, mas não passaram por uma consulta na clínica em 2025? (consulta = serviço 1)
 SELECT COUNT(DISTINCT atendimentos_banho_tosa.id_animal)
 FROM atendimentos_banho_tosa
 LEFT JOIN atendimentos_clinica ON atendimentos_banho_tosa.id_animal = atendimentos_clinica.id_animal
    AND atendimentos_clinica.id_servico_clinica = 1
+   AND YEAR(atendimentos_clinica.data) = 2025
 WHERE atendimentos_clinica.id_servico_clinica IS NULL
   AND YEAR(atendimentos_banho_tosa.data) = 2025;
 
--- 44 (D4). Quanto a clínica ganharia se cada animal do banho sem vacina antirrábica (339) tomasse a vacina e cada um sem consulta (334) fizesse uma consulta? Use os preços da tabela servicos_clinica.
-SELECT 339 * servicos_clinica.preco
+-- 44 (D4). Quanto a clínica ganharia se cada animal do banho sem vacina antirrábica (351) tomasse a vacina e cada um sem consulta (349) fizesse uma consulta? Use os preços da tabela servicos_clinica.
+SELECT 351 * servicos_clinica.preco
 FROM servicos_clinica
 WHERE servicos_clinica.id_servico_clinica = 3;
 
-SELECT 334 * servicos_clinica.preco
+SELECT 349 * servicos_clinica.preco
 FROM servicos_clinica
 WHERE servicos_clinica.id_servico_clinica = 1;
 

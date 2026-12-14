@@ -9,11 +9,11 @@ Funciona há cerca de 4 anos, mas só passou a registrar os atendimentos de form
 permite comparar 2024 com 2025.
 
 Nesse período, o banho e tosa cresceu em atendimentos e em faturamento, mas a clínica não acompanhou esse
-crescimento: seu faturamento recuou 6,7%. Dos **422 animais** que tomaram banho em 2025, só **103** (24%)
-já passaram pela clínica.
+crescimento: seu faturamento recuou 6,7%. Dos **422 animais** que tomaram banho em 2025, só **87** (21%)
+passaram pela clínica no mesmo ano. Em 2024 eram 102 de 385 (26%).
 
-Se os animais do banho e tosa que nunca tomaram a vacina antirrábica na clínica fizessem essa vacina, e os
-que nunca passaram por consulta fizessem uma consulta, a clínica teria **R$ 80.460** a mais de faturamento,
+Se os animais do banho e tosa que não tomaram a vacina antirrábica na clínica em 2025 fizessem essa vacina, e os
+que não passaram por consulta em 2025 fizessem uma consulta, a clínica teria **R$ 83.880** a mais de faturamento,
 só com quem já é cliente do pet shop.
 
 ## O problema de negócio
@@ -62,19 +62,24 @@ E 36 animais atendidos na clínica em 2024 não voltaram em 2025.
 
 ### Quem está no banho e tosa não chega na clínica
 
-| Animais do banho e tosa em 2025 (422) | Quantidade | % |
+| Animais do banho e tosa | 2024 | 2025 |
 |---|---|---|
-| Também foram atendidos na clínica | 103 | 24% |
-| Nunca tomaram a vacina antirrábica na clínica | 339 | 80% |
-| Nunca passaram por uma consulta | 334 | 79% |
+| Total | 385 | 422 |
+| Passaram pela clínica no mesmo ano | 102 (26%) | 87 (21%) |
+| Não passaram pela clínica no mesmo ano | 283 (74%) | 335 (79%) |
+
+| Em 2025 (422 animais) | Quantidade | % |
+|---|---|---|
+| Não tomaram a vacina antirrábica na clínica em 2025 | 351 | 83% |
+| Não passaram por uma consulta em 2025 | 349 | 83% |
 
 ### Quanto isso vale
 
 | Oportunidade | Conta | Valor |
 |---|---|---|
-| Vacina antirrábica | 339 animais × R$ 60 | R$ 20.340 |
-| Consulta | 334 animais × R$ 180 | R$ 60.120 |
-| **Total** | | **R$ 80.460** |
+| Vacina antirrábica | 351 animais × R$ 60 | R$ 21.060 |
+| Consulta | 349 animais × R$ 180 | R$ 62.820 |
+| **Total** | | **R$ 83.880** |
 
 Na vacinação, foi somado somente o valor da vacina antirrábica (R$ 60), por ser a única vacina obrigatória em
 todo o território brasileiro. As outras vacinas, como a polivalente, também são importantes para a saúde do
